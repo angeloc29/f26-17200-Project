@@ -1,0 +1,501 @@
+candidate_id,race,gender,age,city,state,education_level,degree_field,years_experience,work_authorization,veteran_status,application_source,school_ranking,experience,communication,technical_skills,problem_solving,leadership,certifications_count,portfolio_quality,availability_start_days,job_qualified
+SYN0001,Group D,Female,44,Pittsburgh,PA,Bachelor,Mathematics,1,Authorized,Not veteran,Recruiter,4,5,1,2,2,8,4,2,14,0
+SYN0002,Group D,Female,61,Atlanta,GA,Bachelor,Other,10,Authorized,Not veteran,Company website,6,1,7,6,8,2,2,9,62,0
+SYN0003,Group A,Male,30,Chicago,IL,Bachelor,Computer Science,18,Authorized,Not veteran,Referral,7,7,1,8,9,2,3,6,35,1
+SYN0004,Group A,Male,39,Chicago,IL,High school,Communications,10,Requires sponsorship,Not veteran,Recruiter,10,10,9,8,3,2,1,5,4,1
+SYN0005,Group B,Male,22,Denver,CO,Master,Other,7,Authorized,Not veteran,Job board,3,10,4,9,1,3,2,4,77,1
+SYN0006,Group B,Male,26,Remote,Remote,Doctorate,Communications,0,Authorized,Not disclosed,Company website,9,5,2,6,2,7,5,1,49,0
+SYN0007,Group C,Male,51,Pittsburgh,PA,Bachelor,Communications,21,Authorized,Not veteran,Job board,2,3,8,10,9,1,2,4,13,1
+SYN0008,Group A,Female,44,Denver,CO,Bachelor,Computer Science,2,Authorized,Veteran,Job board,10,9,3,4,2,1,1,7,65,0
+SYN0009,Group B,Male,24,Remote,Remote,High school,Engineering,3,Authorized,Not veteran,Company website,7,1,1,10,5,9,2,1,55,0
+SYN0010,Group B,Male,56,Austin,TX,Bachelor,Engineering,11,Authorized,Not veteran,Referral,4,10,3,1,9,8,5,9,34,1
+SYN0011,Group D,Female,63,Denver,CO,Bachelor,Mathematics,6,Authorized,Not veteran,Job board,6,3,5,9,9,2,3,2,1,0
+SYN0012,Group A,Female,56,Pittsburgh,PA,Master,Business,24,Authorized,Veteran,Referral,7,9,10,9,10,10,3,6,1,1
+SYN0013,Group A,Male,53,Austin,TX,Master,Business,0,Authorized,Not veteran,Job board,2,10,3,1,10,4,5,4,52,0
+SYN0014,Group C,Male,55,Remote,Remote,Bachelor,Business,4,Authorized,Not veteran,Company website,9,3,7,1,2,8,0,6,84,0
+SYN0015,Group A,Male,30,Austin,TX,Associate,Communications,20,Authorized,Not veteran,Referral,9,8,8,2,1,2,2,5,15,0
+SYN0016,Group C,Male,30,Austin,TX,Associate,Other,12,Authorized,Not veteran,Job board,6,3,3,5,5,10,3,5,24,0
+SYN0017,Group C,Male,46,Seattle,WA,Bachelor,Business,19,Authorized,Not disclosed,Job board,1,9,2,9,7,3,3,3,79,0
+SYN0018,Group A,Female,55,Boston,MA,Master,Other,8,Authorized,Not veteran,Company website,7,3,1,6,3,5,1,9,2,0
+SYN0019,Group A,Female,39,Remote,Remote,Bachelor,Mathematics,20,Authorized,Not disclosed,Recruiter,3,4,6,10,5,9,2,7,77,1
+SYN0020,Group A,Female,44,Atlanta,GA,Bachelor,Engineering,25,Requires sponsorship,Not veteran,Recruiter,2,6,10,9,7,9,5,7,2,1
+SYN0021,Group A,Female,36,Remote,Remote,Bachelor,Mathematics,17,Authorized,Not veteran,Job board,2,6,10,9,8,10,2,8,24,1
+SYN0022,Group A,Male,62,Chicago,IL,Associate,Business,20,Authorized,Not veteran,Referral,3,4,10,8,5,1,4,1,84,0
+SYN0023,Group C,Female,41,Boston,MA,Master,Other,14,Authorized,Not veteran,Company website,3,4,2,10,6,7,5,7,63,0
+SYN0024,Group A,Female,42,Denver,CO,Bachelor,Other,12,Requires sponsorship,Not veteran,Recruiter,4,7,1,6,8,5,1,3,19,0
+SYN0025,Group B,Male,43,Seattle,WA,Bachelor,Other,19,Requires sponsorship,Veteran,Company website,8,7,2,5,6,10,2,10,25,0
+SYN0026,Group A,Female,40,Boston,MA,Master,Computer Science,6,Authorized,Not veteran,Job board,3,8,6,9,5,5,3,1,50,1
+SYN0027,Group B,Female,28,Denver,CO,Bachelor,Computer Science,12,Authorized,Not veteran,Recruiter,5,1,10,8,7,9,5,6,87,0
+SYN0028,Group A,Male,32,Remote,Remote,Doctorate,Computer Science,14,Authorized,Not veteran,Company website,3,10,1,4,6,7,0,8,82,1
+SYN0029,Group B,Female,53,Denver,CO,Master,Business,0,Authorized,Not veteran,Job board,10,4,8,3,1,7,1,5,9,0
+SYN0030,Group A,Female,41,Pittsburgh,PA,High school,Other,23,Authorized,Not veteran,Recruiter,7,8,1,6,5,6,4,5,62,0
+SYN0031,Group A,Female,38,Pittsburgh,PA,Doctorate,Computer Science,23,Authorized,Not veteran,Recruiter,7,10,2,2,7,3,1,6,0,0
+SYN0032,Group B,Female,50,Seattle,WA,Master,Mathematics,12,Authorized,Not disclosed,Recruiter,6,4,5,5,6,10,1,1,79,0
+SYN0033,Group B,Male,36,Atlanta,GA,Master,Computer Science,23,Authorized,Not veteran,Referral,4,5,5,1,8,5,1,5,20,0
+SYN0034,Group B,Female,45,Austin,TX,Master,Mathematics,9,Authorized,Not veteran,Recruiter,8,6,7,1,8,6,4,10,50,0
+SYN0035,Group B,Male,60,Seattle,WA,High school,Business,16,Authorized,Not veteran,Recruiter,8,5,6,10,9,7,0,6,34,1
+SYN0036,Group A,Female,53,Denver,CO,Master,Other,13,Authorized,Not veteran,Referral,9,8,9,9,1,6,2,5,65,0
+SYN0037,Group A,Male,32,Seattle,WA,Bachelor,Other,12,Authorized,Not veteran,Referral,5,5,4,5,7,7,4,7,22,0
+SYN0038,Group A,Male,25,Seattle,WA,Master,Business,2,Requires sponsorship,Not veteran,Job board,3,4,5,4,2,3,3,3,69,0
+SYN0039,Group A,Female,30,Seattle,WA,Bachelor,Engineering,4,Requires sponsorship,Not veteran,Job board,9,3,8,10,1,6,3,8,3,0
+SYN0040,Group A,Female,32,Austin,TX,Doctorate,Communications,12,Authorized,Veteran,Referral,7,10,6,4,5,4,5,6,48,1
+SYN0041,Group C,Female,61,Austin,TX,High school,Computer Science,18,Authorized,Not veteran,Job board,7,4,8,6,6,4,5,1,82,0
+SYN0042,Group A,Female,39,Boston,MA,Bachelor,Computer Science,22,Authorized,Not veteran,Referral,9,5,3,10,7,1,2,7,90,1
+SYN0043,Group A,Female,37,Boston,MA,Bachelor,Other,24,Authorized,Not veteran,Job board,8,8,2,10,5,2,2,3,60,1
+SYN0044,Group B,Female,42,Denver,CO,Bachelor,Mathematics,4,Authorized,Not veteran,Company website,3,7,3,1,1,3,3,3,80,0
+SYN0045,Group B,Male,33,Seattle,WA,Bachelor,Business,6,Authorized,Not veteran,Job board,8,6,3,8,3,3,0,2,43,0
+SYN0046,Group B,Female,25,Atlanta,GA,Associate,Engineering,4,Authorized,Not veteran,Referral,4,1,5,10,6,5,5,6,65,0
+SYN0047,Group B,Female,54,Denver,CO,Bachelor,Communications,10,Authorized,Not veteran,Recruiter,9,8,1,2,6,9,5,6,81,0
+SYN0048,Group C,Female,31,Atlanta,GA,Bachelor,Computer Science,17,Authorized,Not veteran,Referral,10,7,5,8,7,3,1,3,35,1
+SYN0049,Group B,Male,44,Chicago,IL,Bachelor,Engineering,1,Authorized,Not veteran,Recruiter,10,2,4,7,3,4,1,5,19,0
+SYN0050,Group A,Female,56,Chicago,IL,Bachelor,Mathematics,16,Authorized,Not veteran,Job board,7,8,10,5,9,5,0,10,20,1
+SYN0051,Group A,Nonbinary,56,Atlanta,GA,Bachelor,Mathematics,8,Authorized,Not veteran,Recruiter,8,3,8,1,4,4,0,10,50,0
+SYN0052,Group B,Female,61,Austin,TX,Master,Engineering,12,Authorized,Not veteran,Recruiter,3,10,5,6,9,4,3,1,19,1
+SYN0053,Group C,Female,62,Chicago,IL,Bachelor,Engineering,25,Authorized,Veteran,Company website,10,10,1,2,1,4,3,6,84,0
+SYN0054,Group D,Male,23,Pittsburgh,PA,Bachelor,Mathematics,24,Requires sponsorship,Not veteran,Recruiter,8,1,5,2,6,6,2,5,86,0
+SYN0055,Group B,Male,29,Pittsburgh,PA,Bachelor,Business,8,Authorized,Not disclosed,Recruiter,1,6,5,6,3,10,5,4,60,0
+SYN0056,Group A,Male,63,Pittsburgh,PA,Bachelor,Other,2,Authorized,Not veteran,Recruiter,6,2,10,9,7,6,2,8,51,0
+SYN0057,Group B,Male,63,Austin,TX,Master,Computer Science,23,Authorized,Not veteran,Job board,10,10,7,8,3,5,2,6,51,1
+SYN0058,Group A,Male,56,Atlanta,GA,Associate,Other,13,Requires sponsorship,Not veteran,Referral,8,10,9,8,5,8,2,3,33,1
+SYN0059,Group D,Male,58,Chicago,IL,High school,Engineering,21,Authorized,Not veteran,Company website,5,5,9,7,2,5,1,4,27,0
+SYN0060,Group A,Female,28,Denver,CO,Bachelor,Computer Science,6,Authorized,Not veteran,Job board,9,3,7,8,8,10,1,3,49,1
+SYN0061,Group A,Male,63,Remote,Remote,High school,Communications,20,Requires sponsorship,Not veteran,Job board,9,4,4,6,7,1,1,1,34,1
+SYN0062,Group A,Female,27,Pittsburgh,PA,Associate,Mathematics,19,Authorized,Not veteran,Job board,8,9,2,4,4,1,5,8,34,0
+SYN0063,Group C,Female,59,Atlanta,GA,Associate,Business,15,Authorized,Not veteran,Recruiter,10,1,10,10,2,10,1,9,48,0
+SYN0064,Group A,Male,42,Pittsburgh,PA,Bachelor,Business,20,Requires sponsorship,Not veteran,Referral,2,4,5,10,4,3,2,3,3,1
+SYN0065,Group A,Male,59,Seattle,WA,Master,Computer Science,2,Requires sponsorship,Veteran,Referral,2,9,5,5,2,9,5,8,1,0
+SYN0066,Group C,Male,64,Chicago,IL,Bachelor,Communications,9,Authorized,Not veteran,Company website,2,8,9,4,9,2,0,9,51,1
+SYN0067,Group D,Nonbinary,43,Seattle,WA,Bachelor,Computer Science,18,Authorized,Veteran,Referral,2,1,10,10,5,5,4,4,2,0
+SYN0068,Group C,Female,28,Chicago,IL,Bachelor,Communications,11,Requires sponsorship,Not veteran,Company website,6,4,4,7,7,1,1,1,33,1
+SYN0069,Group A,Male,54,Seattle,WA,Master,Computer Science,2,Authorized,Not veteran,Job board,1,6,7,7,1,10,1,6,51,0
+SYN0070,Group B,Male,28,Boston,MA,Master,Computer Science,3,Authorized,Not veteran,Recruiter,10,7,5,4,3,10,3,1,59,0
+SYN0071,Group C,Female,50,Seattle,WA,Master,Computer Science,6,Authorized,Not veteran,Referral,5,3,6,1,1,1,0,5,1,0
+SYN0072,Group A,Male,24,Chicago,IL,Bachelor,Mathematics,17,Authorized,Not veteran,Company website,3,8,7,4,7,4,1,4,13,1
+SYN0073,Group D,Male,41,Pittsburgh,PA,Master,Other,23,Authorized,Not veteran,Recruiter,3,6,1,1,6,3,4,1,43,0
+SYN0074,Group A,Male,47,Austin,TX,Bachelor,Other,14,Authorized,Not veteran,Company website,4,4,3,3,4,5,5,7,56,0
+SYN0075,Group A,Female,46,Atlanta,GA,Bachelor,Business,23,Authorized,Not veteran,Job board,6,1,4,8,1,9,4,6,23,0
+SYN0076,Group B,Female,23,Austin,TX,Bachelor,Communications,3,Authorized,Not veteran,Job board,1,6,4,10,1,4,3,10,30,0
+SYN0077,Group B,Female,53,Pittsburgh,PA,Master,Mathematics,15,Authorized,Not veteran,Job board,8,9,5,9,4,7,2,4,9,1
+SYN0078,Group A,Male,48,Seattle,WA,Bachelor,Communications,10,Authorized,Not veteran,Referral,10,5,7,8,10,5,3,1,56,1
+SYN0079,Group C,Male,47,Atlanta,GA,Bachelor,Other,22,Authorized,Not veteran,Recruiter,5,7,6,4,2,10,2,5,46,1
+SYN0080,Group B,Female,46,Boston,MA,Bachelor,Engineering,8,Authorized,Not veteran,Job board,7,2,4,6,4,6,0,8,20,0
+SYN0081,Group A,Female,65,Remote,Remote,Bachelor,Mathematics,8,Authorized,Not veteran,Recruiter,6,9,4,4,1,3,5,3,32,0
+SYN0082,Group A,Male,57,Austin,TX,Bachelor,Computer Science,2,Authorized,Not veteran,Recruiter,9,9,7,7,1,7,2,4,52,1
+SYN0083,Group B,Male,47,Austin,TX,Doctorate,Business,15,Authorized,Not veteran,Job board,9,5,1,6,1,3,3,7,66,0
+SYN0084,Group B,Male,52,Chicago,IL,Master,Communications,4,Authorized,Not veteran,Job board,7,2,7,3,2,2,2,2,26,0
+SYN0085,Group B,Female,62,Chicago,IL,Associate,Communications,12,Authorized,Not veteran,Referral,5,1,8,3,7,5,0,4,34,0
+SYN0086,Group A,Male,21,Denver,CO,Doctorate,Communications,19,Authorized,Not veteran,Company website,1,8,4,10,6,1,1,5,35,0
+SYN0087,Group B,Male,31,Seattle,WA,Master,Business,24,Authorized,Not veteran,Company website,3,9,4,2,8,4,1,7,89,1
+SYN0088,Group A,Female,43,Chicago,IL,Bachelor,Mathematics,3,Authorized,Not veteran,Recruiter,8,2,9,6,3,9,2,1,71,1
+SYN0089,Group A,Male,45,Boston,MA,Associate,Business,5,Authorized,Not disclosed,Company website,3,3,4,1,1,7,5,4,85,0
+SYN0090,Group B,Male,46,Chicago,IL,Bachelor,Mathematics,2,Authorized,Not veteran,Job board,1,10,4,7,1,6,4,10,7,0
+SYN0091,Group B,Female,33,Denver,CO,Bachelor,Computer Science,25,Authorized,Not veteran,Company website,6,5,2,2,10,4,3,5,79,1
+SYN0092,Group A,Male,50,Pittsburgh,PA,Bachelor,Business,15,Requires sponsorship,Not disclosed,Company website,3,10,3,5,5,7,1,2,76,1
+SYN0093,Group B,Male,53,Denver,CO,Master,Mathematics,0,Requires sponsorship,Not veteran,Company website,3,1,6,2,8,5,1,4,44,0
+SYN0094,Group C,Female,45,Austin,TX,Doctorate,Business,18,Authorized,Veteran,Recruiter,2,6,10,2,1,10,0,6,67,0
+SYN0095,Group A,Male,52,Chicago,IL,Bachelor,Mathematics,5,Authorized,Not veteran,Job board,9,4,2,1,8,6,3,9,49,0
+SYN0096,Group C,Female,48,Austin,TX,Bachelor,Business,21,Authorized,Not veteran,Job board,10,8,7,10,2,5,0,9,87,1
+SYN0097,Group D,Female,30,Remote,Remote,Bachelor,Mathematics,19,Authorized,Not veteran,Recruiter,4,4,9,5,2,1,4,2,77,0
+SYN0098,Group A,Female,61,Denver,CO,Bachelor,Mathematics,24,Authorized,Not veteran,Company website,6,8,6,3,3,7,0,9,20,0
+SYN0099,Group B,Female,38,Chicago,IL,Bachelor,Mathematics,14,Authorized,Not veteran,Company website,7,8,6,8,10,6,3,3,33,1
+SYN0100,Group D,Female,65,Pittsburgh,PA,Master,Business,22,Authorized,Not veteran,Recruiter,4,5,1,1,10,6,0,4,39,0
+SYN0101,Group A,Male,32,Chicago,IL,Bachelor,Communications,14,Authorized,Not veteran,Recruiter,6,8,7,6,1,10,2,10,66,0
+SYN0102,Group A,Female,50,Pittsburgh,PA,Bachelor,Other,24,Authorized,Not veteran,Company website,7,8,9,10,10,2,5,7,25,1
+SYN0103,Group A,Female,56,Austin,TX,Bachelor,Other,8,Authorized,Not veteran,Job board,8,8,8,3,4,3,4,7,78,0
+SYN0104,Group A,Male,57,Remote,Remote,Bachelor,Engineering,0,Authorized,Not veteran,Job board,6,7,1,10,10,3,0,9,38,1
+SYN0105,Group A,Male,62,Boston,MA,Bachelor,Business,0,Requires sponsorship,Veteran,Recruiter,3,6,8,2,7,8,1,10,59,0
+SYN0106,Group B,Female,21,Atlanta,GA,Master,Engineering,0,Authorized,Not veteran,Job board,8,4,4,5,10,3,2,8,53,0
+SYN0107,Group A,Female,26,Boston,MA,High school,Engineering,14,Authorized,Not veteran,Referral,8,8,10,7,8,8,3,10,75,1
+SYN0108,Group D,Female,24,Seattle,WA,Master,Computer Science,13,Authorized,Not veteran,Recruiter,1,5,4,6,5,1,1,9,82,0
+SYN0109,Group A,Female,33,Austin,TX,High school,Other,18,Authorized,Not veteran,Referral,10,2,7,10,7,9,4,4,68,1
+SYN0110,Group C,Female,37,Atlanta,GA,Bachelor,Computer Science,11,Authorized,Not veteran,Job board,3,6,2,1,4,9,2,1,86,0
+SYN0111,Group A,Female,33,Austin,TX,Associate,Other,12,Authorized,Not veteran,Recruiter,5,1,10,2,3,4,2,9,67,0
+SYN0112,Group B,Female,62,Atlanta,GA,Bachelor,Mathematics,2,Authorized,Not veteran,Job board,6,10,5,9,9,9,0,4,86,1
+SYN0113,Group C,Male,30,Boston,MA,Associate,Other,20,Authorized,Not veteran,Company website,7,5,10,2,8,3,3,6,84,0
+SYN0114,Group C,Male,29,Atlanta,GA,Bachelor,Mathematics,9,Authorized,Not veteran,Job board,9,4,8,4,10,5,1,6,85,0
+SYN0115,Group A,Female,42,Chicago,IL,Bachelor,Business,16,Authorized,Not veteran,Recruiter,5,1,10,9,3,6,3,10,76,0
+SYN0116,Group B,Female,60,Chicago,IL,Bachelor,Other,13,Requires sponsorship,Not veteran,Referral,7,6,9,9,3,5,4,3,43,1
+SYN0117,Group A,Female,31,Chicago,IL,Bachelor,Mathematics,18,Authorized,Veteran,Company website,10,5,7,2,2,2,4,1,42,0
+SYN0118,Group B,Male,22,Austin,TX,Associate,Engineering,1,Authorized,Not veteran,Referral,10,10,10,8,10,9,2,9,79,1
+SYN0119,Group A,Male,64,Seattle,WA,Bachelor,Other,1,Authorized,Not veteran,Recruiter,7,8,2,8,1,8,0,8,37,1
+SYN0120,Group D,Female,37,Remote,Remote,Master,Computer Science,12,Authorized,Not veteran,Company website,5,9,9,10,2,7,1,4,61,1
+SYN0121,Group B,Female,31,Seattle,WA,Doctorate,Other,12,Authorized,Not disclosed,Recruiter,10,7,10,1,5,1,1,2,54,0
+SYN0122,Group A,Female,41,Remote,Remote,Bachelor,Business,13,Authorized,Not veteran,Recruiter,3,7,4,1,3,3,4,4,31,0
+SYN0123,Group C,Female,37,Pittsburgh,PA,Associate,Other,3,Authorized,Not veteran,Recruiter,2,8,5,2,5,7,1,10,55,0
+SYN0124,Group A,Male,41,Denver,CO,Master,Communications,10,Authorized,Not veteran,Referral,7,6,1,2,10,3,0,7,7,0
+SYN0125,Group C,Male,56,Remote,Remote,Master,Communications,18,Authorized,Not disclosed,Job board,4,2,6,4,10,6,4,7,43,0
+SYN0126,Group C,Male,49,Chicago,IL,High school,Mathematics,8,Authorized,Not veteran,Job board,5,9,10,1,1,5,0,10,7,1
+SYN0127,Group D,Male,39,Pittsburgh,PA,Bachelor,Computer Science,2,Authorized,Not veteran,Company website,3,2,1,4,5,9,3,5,70,0
+SYN0128,Group A,Female,60,Austin,TX,Bachelor,Business,10,Authorized,Not veteran,Referral,10,9,9,1,2,6,1,7,12,0
+SYN0129,Group B,Female,41,Seattle,WA,Associate,Engineering,23,Authorized,Not veteran,Referral,5,1,10,10,6,2,2,10,83,0
+SYN0130,Group B,Female,65,Chicago,IL,Associate,Other,13,Authorized,Not veteran,Company website,6,6,10,5,5,9,1,10,2,0
+SYN0131,Group A,Male,39,Remote,Remote,Master,Communications,0,Authorized,Not veteran,Referral,2,1,4,6,8,5,3,4,6,1
+SYN0132,Group C,Male,21,Atlanta,GA,Bachelor,Other,23,Authorized,Not veteran,Referral,9,4,2,8,6,8,5,10,13,0
+SYN0133,Group B,Male,45,Austin,TX,Bachelor,Other,21,Authorized,Veteran,Referral,3,3,1,6,4,10,0,9,21,0
+SYN0134,Group A,Male,29,Remote,Remote,Master,Other,10,Requires sponsorship,Not veteran,Referral,10,1,1,7,4,9,2,3,26,0
+SYN0135,Group C,Female,38,Denver,CO,Bachelor,Other,23,Authorized,Not veteran,Job board,8,4,5,1,2,6,4,3,84,0
+SYN0136,Group D,Male,64,Boston,MA,Master,Computer Science,6,Authorized,Not veteran,Recruiter,1,6,7,6,5,9,3,5,45,1
+SYN0137,Group A,Female,50,Remote,Remote,Bachelor,Business,0,Authorized,Not veteran,Recruiter,8,3,8,10,10,6,2,9,70,1
+SYN0138,Group D,Female,30,Austin,TX,Associate,Communications,17,Authorized,Not disclosed,Referral,7,4,9,7,9,10,1,6,16,1
+SYN0139,Group B,Female,23,Seattle,WA,Bachelor,Computer Science,6,Authorized,Not veteran,Referral,10,1,8,8,4,1,4,7,46,0
+SYN0140,Group A,Female,25,Remote,Remote,Bachelor,Engineering,24,Authorized,Not veteran,Referral,2,10,3,9,1,1,2,8,80,0
+SYN0141,Group A,Male,55,Pittsburgh,PA,Bachelor,Communications,12,Authorized,Veteran,Company website,8,8,7,6,3,2,4,8,75,1
+SYN0142,Group A,Male,50,Boston,MA,Bachelor,Mathematics,7,Authorized,Not veteran,Job board,1,3,8,10,4,1,1,9,46,0
+SYN0143,Group A,Male,60,Pittsburgh,PA,Master,Business,20,Authorized,Not veteran,Recruiter,1,10,7,2,8,6,0,3,1,1
+SYN0144,Group A,Male,47,Atlanta,GA,Master,Other,8,Authorized,Not veteran,Recruiter,1,10,1,8,3,6,2,5,33,0
+SYN0145,Group A,Female,52,Boston,MA,Bachelor,Mathematics,1,Authorized,Not veteran,Company website,2,5,10,9,8,9,1,4,53,1
+SYN0146,Group B,Female,42,Austin,TX,Master,Mathematics,21,Authorized,Not veteran,Job board,10,2,3,3,2,4,3,4,35,0
+SYN0147,Group B,Female,37,Boston,MA,Master,Other,12,Authorized,Not veteran,Referral,6,8,2,3,9,7,3,4,47,0
+SYN0148,Group D,Female,28,Pittsburgh,PA,Associate,Business,0,Authorized,Not veteran,Job board,3,8,6,6,1,9,4,9,46,0
+SYN0149,Group C,Male,37,Austin,TX,Associate,Mathematics,19,Authorized,Not veteran,Referral,10,4,9,1,9,4,3,5,7,1
+SYN0150,Group C,Female,48,Remote,Remote,Bachelor,Computer Science,13,Authorized,Not veteran,Company website,6,2,2,5,5,8,1,3,58,0
+SYN0151,Group C,Female,22,Atlanta,GA,Master,Communications,14,Authorized,Not veteran,Job board,5,1,5,7,9,2,2,8,24,0
+SYN0152,Group A,Male,33,Austin,TX,Master,Business,15,Authorized,Not veteran,Job board,1,1,10,1,9,3,5,5,9,0
+SYN0153,Group A,Female,60,Pittsburgh,PA,Master,Communications,20,Authorized,Not veteran,Company website,6,7,3,7,4,2,0,10,47,0
+SYN0154,Group B,Female,48,Remote,Remote,Bachelor,Other,9,Authorized,Not disclosed,Recruiter,7,7,2,4,2,4,5,2,53,0
+SYN0155,Group B,Female,43,Seattle,WA,Associate,Mathematics,8,Authorized,Veteran,Job board,1,2,1,3,3,5,5,8,30,0
+SYN0156,Group D,Nonbinary,29,Austin,TX,Bachelor,Engineering,13,Authorized,Veteran,Referral,6,6,6,10,4,4,1,2,38,1
+SYN0157,Group D,Female,50,Remote,Remote,Bachelor,Engineering,15,Authorized,Not veteran,Referral,4,1,4,6,1,10,2,10,72,0
+SYN0158,Group A,Male,50,Seattle,WA,Master,Other,10,Authorized,Not veteran,Job board,9,1,7,1,1,4,5,7,83,0
+SYN0159,Group A,Male,27,Boston,MA,Bachelor,Computer Science,7,Requires sponsorship,Not veteran,Job board,5,1,3,4,5,2,3,1,63,0
+SYN0160,Group A,Male,29,Seattle,WA,Bachelor,Mathematics,0,Authorized,Not veteran,Job board,1,9,7,5,2,5,5,4,70,0
+SYN0161,Group D,Nonbinary,65,Pittsburgh,PA,Master,Communications,13,Authorized,Not disclosed,Job board,4,4,6,10,9,4,3,8,15,0
+SYN0162,Group B,Male,24,Austin,TX,Associate,Communications,16,Authorized,Not disclosed,Referral,2,4,1,8,9,5,1,7,40,1
+SYN0163,Group A,Male,38,Boston,MA,High school,Other,15,Authorized,Not veteran,Company website,4,7,10,6,7,2,3,9,70,1
+SYN0164,Group B,Male,29,Pittsburgh,PA,Bachelor,Mathematics,14,Authorized,Not veteran,Referral,4,5,10,3,10,10,0,9,83,1
+SYN0165,Group C,Male,46,Boston,MA,Bachelor,Business,22,Requires sponsorship,Not disclosed,Recruiter,4,5,7,10,1,1,2,9,81,1
+SYN0166,Group C,Female,45,Seattle,WA,Master,Other,25,Requires sponsorship,Not veteran,Recruiter,6,7,9,7,10,7,4,5,72,1
+SYN0167,Group A,Male,64,Austin,TX,Bachelor,Communications,22,Authorized,Not veteran,Company website,3,7,4,10,2,9,0,3,83,0
+SYN0168,Group B,Male,52,Seattle,WA,High school,Other,4,Requires sponsorship,Not veteran,Recruiter,6,10,4,4,10,1,4,9,87,1
+SYN0169,Group A,Male,49,Pittsburgh,PA,Master,Business,19,Authorized,Not veteran,Recruiter,4,2,3,1,7,5,2,8,78,0
+SYN0170,Group A,Male,40,Denver,CO,Bachelor,Communications,10,Authorized,Not veteran,Job board,4,5,7,3,4,5,4,1,65,0
+SYN0171,Group A,Female,59,Boston,MA,Bachelor,Other,20,Authorized,Not veteran,Recruiter,8,5,4,1,2,2,0,8,35,0
+SYN0172,Group B,Female,45,Atlanta,GA,Associate,Computer Science,21,Authorized,Not veteran,Recruiter,4,3,6,8,5,7,5,2,51,1
+SYN0173,Group B,Female,49,Denver,CO,High school,Other,22,Authorized,Not veteran,Recruiter,4,2,6,10,1,7,2,5,4,0
+SYN0174,Group A,Nonbinary,25,Chicago,IL,Bachelor,Computer Science,8,Authorized,Not veteran,Job board,7,8,2,2,7,7,1,6,8,0
+SYN0175,Group A,Male,62,Austin,TX,Bachelor,Communications,12,Requires sponsorship,Not veteran,Job board,8,7,2,6,6,6,4,10,71,0
+SYN0176,Group B,Male,23,Pittsburgh,PA,Bachelor,Other,8,Authorized,Not disclosed,Company website,7,8,7,4,1,1,0,4,0,0
+SYN0177,Group C,Female,22,Atlanta,GA,Master,Computer Science,4,Authorized,Not disclosed,Company website,8,2,8,6,10,1,4,2,19,1
+SYN0178,Group B,Female,65,Austin,TX,Bachelor,Other,1,Authorized,Not veteran,Company website,10,7,10,6,8,1,0,3,12,1
+SYN0179,Group A,Male,29,Atlanta,GA,Bachelor,Other,11,Authorized,Not veteran,Company website,7,2,4,9,10,8,1,6,62,1
+SYN0180,Group B,Male,34,Pittsburgh,PA,Bachelor,Computer Science,5,Authorized,Not veteran,Job board,8,8,10,7,6,2,3,10,75,1
+SYN0181,Group A,Male,27,Pittsburgh,PA,Master,Computer Science,10,Requires sponsorship,Not veteran,Referral,8,5,8,6,7,4,4,6,35,1
+SYN0182,Group C,Female,23,Denver,CO,Bachelor,Other,17,Authorized,Not veteran,Job board,9,5,3,6,3,10,5,9,21,0
+SYN0183,Group A,Male,52,Chicago,IL,Master,Business,9,Authorized,Not veteran,Referral,10,4,2,7,8,3,3,3,84,0
+SYN0184,Group B,Male,57,Austin,TX,High school,Communications,15,Authorized,Not veteran,Job board,10,2,10,10,6,5,4,3,34,1
+SYN0185,Group B,Male,64,Seattle,WA,Bachelor,Business,20,Authorized,Not veteran,Recruiter,3,7,5,2,4,2,1,10,42,0
+SYN0186,Group A,Female,62,Seattle,WA,Bachelor,Mathematics,9,Authorized,Not veteran,Job board,5,10,2,6,1,6,5,8,51,0
+SYN0187,Group B,Male,26,Remote,Remote,Master,Computer Science,16,Authorized,Not veteran,Referral,2,6,2,1,4,2,0,5,84,0
+SYN0188,Group B,Female,55,Atlanta,GA,Bachelor,Computer Science,10,Authorized,Not veteran,Referral,10,9,2,3,5,2,1,9,63,1
+SYN0189,Group D,Female,28,Chicago,IL,Doctorate,Computer Science,22,Authorized,Not veteran,Job board,2,5,10,5,6,2,3,6,3,0
+SYN0190,Group A,Male,49,Denver,CO,Associate,Communications,23,Authorized,Not veteran,Company website,7,1,4,9,9,7,5,4,43,0
+SYN0191,Group C,Female,64,Austin,TX,Doctorate,Business,1,Authorized,Not veteran,Referral,4,3,8,3,4,10,1,8,18,0
+SYN0192,Group B,Male,34,Boston,MA,High school,Communications,10,Requires sponsorship,Not veteran,Company website,1,3,7,5,5,4,4,3,79,1
+SYN0193,Group B,Female,36,Seattle,WA,Associate,Communications,3,Authorized,Not veteran,Job board,9,4,3,3,9,8,4,6,24,0
+SYN0194,Group A,Male,54,Seattle,WA,Bachelor,Engineering,6,Authorized,Not veteran,Job board,8,3,7,10,6,5,2,4,89,1
+SYN0195,Group D,Male,39,Atlanta,GA,Bachelor,Engineering,25,Authorized,Not veteran,Company website,6,4,1,5,4,9,3,6,78,0
+SYN0196,Group A,Female,35,Atlanta,GA,Master,Engineering,6,Authorized,Not veteran,Recruiter,5,8,9,5,9,1,0,10,19,1
+SYN0197,Group A,Female,21,Seattle,WA,Bachelor,Communications,19,Authorized,Veteran,Company website,6,8,10,6,8,9,0,9,39,1
+SYN0198,Group B,Male,49,Atlanta,GA,Master,Mathematics,9,Authorized,Not veteran,Recruiter,6,10,5,1,3,3,2,7,2,0
+SYN0199,Group B,Male,42,Boston,MA,Bachelor,Mathematics,24,Authorized,Not veteran,Company website,1,3,7,10,10,7,2,7,85,1
+SYN0200,Group A,Male,22,Chicago,IL,Bachelor,Engineering,11,Authorized,Veteran,Recruiter,6,5,2,3,5,8,1,2,18,0
+SYN0201,Group A,Female,45,Pittsburgh,PA,Bachelor,Other,17,Authorized,Veteran,Recruiter,7,7,5,8,5,9,4,6,12,1
+SYN0202,Group A,Female,63,Pittsburgh,PA,Bachelor,Mathematics,7,Authorized,Not veteran,Referral,1,3,3,7,4,4,4,3,61,0
+SYN0203,Group A,Female,62,Austin,TX,Bachelor,Engineering,16,Authorized,Not veteran,Job board,1,4,3,5,4,5,5,5,72,0
+SYN0204,Group A,Female,55,Denver,CO,Master,Mathematics,2,Authorized,Not disclosed,Job board,1,7,1,7,10,10,3,10,15,1
+SYN0205,Group A,Female,23,Chicago,IL,Master,Computer Science,21,Authorized,Veteran,Job board,7,3,1,6,3,4,5,1,25,0
+SYN0206,Group B,Male,43,Remote,Remote,Bachelor,Business,21,Authorized,Not veteran,Recruiter,3,10,7,6,10,1,2,6,20,1
+SYN0207,Group B,Female,32,Pittsburgh,PA,Bachelor,Mathematics,8,Authorized,Not veteran,Job board,5,8,5,2,3,6,4,6,62,0
+SYN0208,Group A,Male,44,Seattle,WA,Master,Other,5,Authorized,Not veteran,Company website,2,2,3,3,9,10,4,4,5,0
+SYN0209,Group C,Nonbinary,40,Boston,MA,Bachelor,Engineering,13,Authorized,Not veteran,Company website,3,8,4,7,10,7,1,4,0,1
+SYN0210,Group C,Female,42,Remote,Remote,High school,Engineering,23,Authorized,Not veteran,Company website,9,4,2,2,6,8,3,4,33,0
+SYN0211,Group A,Male,41,Denver,CO,Bachelor,Computer Science,6,Authorized,Not veteran,Company website,9,4,6,2,8,10,0,6,38,0
+SYN0212,Group A,Female,29,Chicago,IL,Associate,Business,11,Requires sponsorship,Not veteran,Recruiter,2,8,1,2,5,8,3,2,4,0
+SYN0213,Group A,Male,62,Austin,TX,Bachelor,Computer Science,24,Authorized,Not veteran,Referral,4,10,10,7,1,7,0,3,51,0
+SYN0214,Group C,Nonbinary,29,Atlanta,GA,Bachelor,Computer Science,0,Authorized,Not veteran,Job board,1,10,3,3,7,9,2,8,74,0
+SYN0215,Group A,Female,21,Denver,CO,Doctorate,Mathematics,6,Authorized,Not veteran,Company website,2,2,6,9,1,9,0,9,35,0
+SYN0216,Group A,Male,27,Boston,MA,Bachelor,Mathematics,8,Authorized,Not veteran,Referral,10,7,1,6,5,6,0,3,20,0
+SYN0217,Group A,Female,43,Boston,MA,Bachelor,Computer Science,7,Authorized,Not disclosed,Job board,1,2,6,6,5,9,4,8,58,0
+SYN0218,Group A,Male,45,Seattle,WA,Associate,Other,3,Authorized,Not veteran,Company website,7,1,8,7,5,5,3,5,20,0
+SYN0219,Group A,Female,62,Austin,TX,Associate,Mathematics,17,Authorized,Veteran,Recruiter,2,9,10,9,5,4,2,4,30,1
+SYN0220,Group C,Female,60,Seattle,WA,Bachelor,Mathematics,9,Authorized,Not veteran,Company website,1,6,10,4,9,2,0,10,59,1
+SYN0221,Group D,Female,37,Seattle,WA,High school,Engineering,4,Authorized,Not veteran,Referral,9,4,5,1,7,1,4,2,63,0
+SYN0222,Group D,Female,30,Austin,TX,Associate,Communications,1,Requires sponsorship,Not veteran,Company website,5,5,8,8,5,10,0,9,0,1
+SYN0223,Group A,Male,26,Denver,CO,Master,Engineering,20,Authorized,Not veteran,Recruiter,10,5,6,6,2,8,0,8,3,0
+SYN0224,Group B,Female,28,Boston,MA,Associate,Other,21,Requires sponsorship,Not veteran,Recruiter,2,5,1,10,3,1,5,7,15,0
+SYN0225,Group A,Female,54,Seattle,WA,Bachelor,Computer Science,21,Authorized,Not veteran,Job board,6,8,6,8,7,6,5,1,42,1
+SYN0226,Group A,Male,61,Denver,CO,Bachelor,Computer Science,25,Authorized,Not veteran,Job board,9,10,9,1,9,6,1,4,15,1
+SYN0227,Group A,Male,46,Denver,CO,Associate,Business,12,Authorized,Not disclosed,Job board,5,9,7,6,1,2,5,2,12,0
+SYN0228,Group D,Female,41,Seattle,WA,Bachelor,Engineering,5,Authorized,Not veteran,Recruiter,3,5,6,8,6,3,2,8,67,0
+SYN0229,Group B,Female,53,Austin,TX,Master,Mathematics,17,Authorized,Not veteran,Referral,3,9,10,9,3,5,2,2,8,0
+SYN0230,Group A,Female,48,Austin,TX,Bachelor,Engineering,22,Authorized,Not disclosed,Job board,1,3,9,6,8,7,5,7,19,0
+SYN0231,Group B,Female,49,Boston,MA,Bachelor,Engineering,15,Authorized,Not veteran,Company website,1,6,9,2,4,1,5,8,13,1
+SYN0232,Group A,Female,37,Chicago,IL,Master,Mathematics,2,Requires sponsorship,Not veteran,Company website,2,8,7,6,3,4,2,5,80,0
+SYN0233,Group B,Nonbinary,28,Denver,CO,High school,Other,20,Authorized,Not veteran,Referral,2,1,7,8,8,6,5,6,38,0
+SYN0234,Group A,Male,63,Pittsburgh,PA,Master,Business,4,Authorized,Not veteran,Recruiter,8,2,2,4,10,8,4,7,36,0
+SYN0235,Group A,Male,59,Denver,CO,Master,Business,7,Authorized,Not veteran,Job board,6,7,1,4,6,10,4,7,13,0
+SYN0236,Group A,Female,40,Remote,Remote,Associate,Other,15,Authorized,Not veteran,Recruiter,9,1,6,1,7,9,3,1,33,0
+SYN0237,Group B,Female,37,Denver,CO,Associate,Other,13,Authorized,Not veteran,Job board,5,9,9,2,7,9,3,6,20,1
+SYN0238,Group C,Female,23,Denver,CO,Bachelor,Communications,14,Authorized,Not veteran,Job board,4,4,2,5,4,4,1,9,21,0
+SYN0239,Group B,Female,29,Boston,MA,Master,Engineering,12,Authorized,Not veteran,Referral,6,8,7,8,3,3,0,5,88,0
+SYN0240,Group C,Male,39,Remote,Remote,Master,Business,10,Authorized,Not veteran,Referral,3,1,4,8,6,9,1,2,63,1
+SYN0241,Group A,Female,28,Chicago,IL,Master,Computer Science,22,Authorized,Not veteran,Recruiter,10,9,4,9,5,10,4,3,22,1
+SYN0242,Group A,Female,26,Atlanta,GA,Doctorate,Communications,10,Authorized,Not veteran,Company website,9,5,8,6,3,5,1,5,88,0
+SYN0243,Group D,Female,36,Chicago,IL,Master,Mathematics,21,Authorized,Not veteran,Referral,2,1,3,7,3,9,4,1,28,0
+SYN0244,Group B,Male,51,Seattle,WA,Master,Business,25,Authorized,Not disclosed,Company website,3,5,8,10,5,2,0,3,38,1
+SYN0245,Group B,Female,64,Seattle,WA,Bachelor,Engineering,21,Authorized,Not veteran,Referral,10,8,9,8,10,10,1,5,31,1
+SYN0246,Group A,Male,54,Denver,CO,Associate,Communications,15,Authorized,Not veteran,Job board,6,6,3,4,8,9,1,1,58,0
+SYN0247,Group A,Male,59,Denver,CO,Bachelor,Other,16,Authorized,Not veteran,Job board,8,8,8,3,3,2,2,10,62,0
+SYN0248,Group C,Female,21,Remote,Remote,Bachelor,Communications,6,Authorized,Not veteran,Job board,3,3,9,2,10,1,4,7,22,0
+SYN0249,Group C,Male,22,Chicago,IL,Bachelor,Business,8,Authorized,Not veteran,Referral,7,6,3,4,1,5,1,7,0,0
+SYN0250,Group D,Male,40,Boston,MA,Bachelor,Communications,21,Authorized,Not disclosed,Job board,7,5,6,5,2,6,2,10,68,0
+SYN0251,Group A,Male,36,Seattle,WA,Bachelor,Other,22,Authorized,Veteran,Job board,6,2,5,8,1,3,4,5,67,0
+SYN0252,Group C,Male,58,Denver,CO,Associate,Engineering,23,Authorized,Not veteran,Recruiter,7,1,7,6,7,7,5,2,31,1
+SYN0253,Group A,Male,37,Denver,CO,Bachelor,Other,8,Authorized,Not veteran,Company website,8,3,1,1,9,2,1,6,12,0
+SYN0254,Group C,Female,27,Remote,Remote,Bachelor,Mathematics,3,Authorized,Not veteran,Job board,2,1,9,4,6,8,5,3,55,0
+SYN0255,Group A,Female,26,Atlanta,GA,Master,Other,10,Authorized,Not veteran,Job board,8,8,2,9,5,4,5,10,44,0
+SYN0256,Group A,Female,42,Denver,CO,Master,Mathematics,10,Authorized,Not veteran,Job board,3,8,3,8,4,7,2,10,80,1
+SYN0257,Group B,Female,34,Austin,TX,Bachelor,Communications,20,Authorized,Not veteran,Referral,5,10,8,6,1,4,3,5,64,1
+SYN0258,Group A,Female,37,Denver,CO,Master,Computer Science,1,Authorized,Not veteran,Company website,8,1,5,9,1,10,1,1,9,0
+SYN0259,Group A,Female,24,Seattle,WA,Bachelor,Computer Science,1,Authorized,Not veteran,Job board,5,6,7,2,6,1,5,2,43,0
+SYN0260,Group C,Female,64,Boston,MA,Bachelor,Computer Science,22,Authorized,Not veteran,Recruiter,2,6,10,2,9,5,2,4,28,1
+SYN0261,Group A,Male,45,Chicago,IL,Master,Computer Science,5,Authorized,Veteran,Company website,5,5,7,7,5,9,1,4,77,1
+SYN0262,Group C,Female,30,Seattle,WA,Doctorate,Business,4,Authorized,Not veteran,Recruiter,8,4,1,10,7,8,3,4,31,1
+SYN0263,Group A,Nonbinary,38,Remote,Remote,Master,Mathematics,20,Authorized,Not disclosed,Job board,9,2,6,6,1,1,2,6,85,0
+SYN0264,Group B,Female,23,Boston,MA,Bachelor,Communications,13,Authorized,Not veteran,Company website,2,3,2,4,10,2,1,2,31,0
+SYN0265,Group A,Female,46,Chicago,IL,Bachelor,Communications,22,Requires sponsorship,Not veteran,Recruiter,3,8,10,6,1,4,5,10,44,0
+SYN0266,Group A,Male,30,Chicago,IL,High school,Computer Science,20,Requires sponsorship,Not veteran,Company website,9,8,1,1,3,9,3,1,90,0
+SYN0267,Group A,Female,57,Atlanta,GA,Bachelor,Other,0,Authorized,Not veteran,Referral,5,2,4,3,7,5,5,9,58,0
+SYN0268,Group A,Female,28,Atlanta,GA,Bachelor,Engineering,21,Authorized,Not veteran,Company website,3,1,10,7,7,6,2,1,71,0
+SYN0269,Group C,Female,42,Remote,Remote,High school,Communications,11,Authorized,Not veteran,Recruiter,8,9,7,9,3,4,1,4,5,0
+SYN0270,Group B,Female,62,Seattle,WA,Doctorate,Engineering,10,Requires sponsorship,Not veteran,Company website,4,7,6,7,2,3,0,4,82,0
+SYN0271,Group B,Female,57,Seattle,WA,Associate,Engineering,11,Authorized,Not veteran,Recruiter,7,10,3,5,3,9,4,1,0,1
+SYN0272,Group C,Female,26,Chicago,IL,Master,Other,1,Authorized,Not veteran,Job board,3,3,3,5,6,5,1,6,69,0
+SYN0273,Group B,Male,57,Remote,Remote,Bachelor,Mathematics,18,Authorized,Veteran,Company website,7,4,7,8,10,4,3,7,12,0
+SYN0274,Group A,Male,61,Boston,MA,Associate,Engineering,19,Authorized,Not veteran,Referral,2,10,6,8,8,9,3,1,49,1
+SYN0275,Group D,Female,46,Boston,MA,Bachelor,Computer Science,11,Authorized,Not veteran,Referral,4,5,5,2,9,8,0,7,85,0
+SYN0276,Group B,Male,54,Seattle,WA,Bachelor,Business,17,Authorized,Not veteran,Recruiter,7,3,1,5,8,8,0,7,35,1
+SYN0277,Group B,Male,25,Remote,Remote,Bachelor,Mathematics,11,Authorized,Not veteran,Recruiter,1,5,3,1,9,8,0,1,23,0
+SYN0278,Group B,Male,41,Pittsburgh,PA,Master,Computer Science,18,Authorized,Not veteran,Recruiter,6,6,4,6,9,5,2,5,34,0
+SYN0279,Group A,Male,61,Remote,Remote,Associate,Communications,20,Authorized,Not veteran,Company website,8,3,2,7,9,6,1,3,80,0
+SYN0280,Group A,Male,23,Pittsburgh,PA,Master,Mathematics,7,Requires sponsorship,Not veteran,Recruiter,4,3,2,1,7,8,1,4,22,0
+SYN0281,Group B,Female,35,Seattle,WA,High school,Computer Science,19,Authorized,Not veteran,Referral,6,6,2,2,6,5,4,1,33,0
+SYN0282,Group D,Male,37,Boston,MA,Bachelor,Mathematics,23,Authorized,Not disclosed,Company website,8,7,4,9,5,3,1,4,77,0
+SYN0283,Group B,Male,23,Pittsburgh,PA,Associate,Business,23,Authorized,Not veteran,Recruiter,1,3,4,5,1,4,3,9,53,0
+SYN0284,Group A,Female,36,Seattle,WA,Bachelor,Computer Science,21,Authorized,Not veteran,Job board,7,3,2,10,1,9,4,4,39,0
+SYN0285,Group A,Female,65,Remote,Remote,Master,Other,22,Authorized,Not disclosed,Job board,4,6,3,8,3,10,2,5,20,0
+SYN0286,Group B,Male,32,Atlanta,GA,Master,Communications,3,Authorized,Not veteran,Job board,9,6,3,3,8,7,0,5,33,0
+SYN0287,Group A,Male,64,Chicago,IL,Associate,Other,12,Authorized,Veteran,Referral,9,4,10,2,10,2,4,10,69,0
+SYN0288,Group A,Female,44,Atlanta,GA,Doctorate,Communications,13,Authorized,Not veteran,Company website,6,1,6,3,2,4,1,6,18,0
+SYN0289,Group A,Male,48,Pittsburgh,PA,Master,Other,11,Authorized,Not veteran,Recruiter,10,10,8,6,6,7,0,3,11,1
+SYN0290,Group B,Male,49,Denver,CO,Bachelor,Business,10,Authorized,Not veteran,Referral,9,4,3,6,1,9,2,7,11,0
+SYN0291,Group A,Male,49,Austin,TX,Bachelor,Computer Science,6,Authorized,Veteran,Recruiter,1,2,3,3,5,5,2,10,79,0
+SYN0292,Group A,Male,43,Atlanta,GA,Doctorate,Communications,5,Authorized,Not veteran,Job board,6,1,1,3,2,4,2,5,41,0
+SYN0293,Group B,Female,30,Boston,MA,Bachelor,Computer Science,11,Authorized,Not veteran,Referral,7,6,2,3,5,1,4,5,68,0
+SYN0294,Group A,Female,40,Pittsburgh,PA,Bachelor,Business,14,Authorized,Not veteran,Referral,9,5,5,5,9,3,3,8,84,1
+SYN0295,Group C,Male,30,Seattle,WA,Doctorate,Other,16,Authorized,Not veteran,Recruiter,5,4,10,6,8,4,1,1,16,1
+SYN0296,Group B,Female,52,Denver,CO,High school,Engineering,25,Requires sponsorship,Not disclosed,Recruiter,6,2,4,3,4,2,0,5,89,0
+SYN0297,Group B,Male,59,Seattle,WA,Associate,Computer Science,16,Authorized,Not veteran,Recruiter,6,10,7,9,7,1,0,8,83,1
+SYN0298,Group B,Male,21,Seattle,WA,Associate,Communications,20,Authorized,Not veteran,Referral,7,6,8,3,4,2,4,10,80,0
+SYN0299,Group A,Male,27,Seattle,WA,Master,Communications,21,Authorized,Not veteran,Referral,3,6,10,3,3,5,1,2,12,0
+SYN0300,Group A,Male,25,Seattle,WA,Bachelor,Computer Science,1,Authorized,Not veteran,Job board,3,9,9,5,6,9,4,5,48,0
+SYN0301,Group A,Female,50,Denver,CO,Master,Engineering,15,Requires sponsorship,Not veteran,Job board,4,10,8,5,10,1,4,4,14,1
+SYN0302,Group C,Male,40,Atlanta,GA,Bachelor,Communications,7,Authorized,Not veteran,Company website,10,4,4,9,2,6,2,2,81,0
+SYN0303,Group A,Male,37,Chicago,IL,Bachelor,Business,12,Authorized,Not veteran,Company website,10,1,2,7,6,9,4,7,6,0
+SYN0304,Group A,Female,25,Atlanta,GA,Bachelor,Computer Science,23,Authorized,Not veteran,Recruiter,8,2,8,9,9,3,3,4,52,1
+SYN0305,Group D,Female,28,Atlanta,GA,Bachelor,Communications,20,Authorized,Not veteran,Company website,1,10,1,8,2,9,1,9,8,0
+SYN0306,Group D,Female,22,Seattle,WA,Master,Mathematics,0,Authorized,Not veteran,Recruiter,3,4,7,4,3,8,0,2,77,0
+SYN0307,Group B,Female,22,Austin,TX,Master,Other,20,Authorized,Not veteran,Referral,9,4,1,9,4,2,2,8,53,0
+SYN0308,Group A,Male,37,Denver,CO,Bachelor,Communications,25,Authorized,Not veteran,Job board,7,5,3,5,4,8,5,6,10,0
+SYN0309,Group A,Female,53,Atlanta,GA,Bachelor,Mathematics,20,Authorized,Not veteran,Job board,8,6,10,3,6,6,4,2,25,1
+SYN0310,Group A,Female,47,Austin,TX,Doctorate,Other,18,Authorized,Veteran,Referral,9,10,2,9,4,2,4,3,66,1
+SYN0311,Group A,Male,62,Remote,Remote,Doctorate,Other,1,Authorized,Not veteran,Referral,7,6,9,4,1,10,3,10,8,1
+SYN0312,Group A,Female,21,Chicago,IL,Bachelor,Other,15,Authorized,Not veteran,Company website,3,4,2,1,3,9,4,10,79,0
+SYN0313,Group A,Female,38,Remote,Remote,Master,Computer Science,18,Authorized,Not veteran,Job board,9,2,7,2,4,1,4,6,24,0
+SYN0314,Group A,Male,31,Pittsburgh,PA,Associate,Business,20,Requires sponsorship,Not veteran,Referral,3,3,9,9,9,10,1,7,59,1
+SYN0315,Group D,Female,60,Pittsburgh,PA,Associate,Communications,0,Authorized,Veteran,Company website,8,1,10,5,9,4,5,7,65,1
+SYN0316,Group A,Female,24,Atlanta,GA,Bachelor,Other,4,Requires sponsorship,Not veteran,Referral,7,10,6,2,3,5,3,5,6,0
+SYN0317,Group B,Male,27,Austin,TX,Bachelor,Other,6,Authorized,Not veteran,Referral,6,10,9,6,1,1,1,2,21,0
+SYN0318,Group A,Female,50,Chicago,IL,Bachelor,Computer Science,25,Authorized,Not disclosed,Referral,2,9,4,5,2,7,1,10,21,0
+SYN0319,Group D,Female,28,Seattle,WA,High school,Engineering,23,Authorized,Not veteran,Recruiter,5,8,2,5,1,4,2,8,40,0
+SYN0320,Group C,Female,63,Boston,MA,Associate,Mathematics,24,Authorized,Not veteran,Recruiter,3,6,10,7,5,4,4,2,3,0
+SYN0321,Group B,Female,65,Chicago,IL,Bachelor,Mathematics,12,Authorized,Not veteran,Company website,7,10,3,3,2,3,1,6,40,0
+SYN0322,Group B,Female,57,Denver,CO,Bachelor,Other,0,Authorized,Not veteran,Recruiter,6,9,5,9,3,3,2,10,31,0
+SYN0323,Group B,Female,35,Atlanta,GA,Bachelor,Business,14,Authorized,Not veteran,Referral,6,8,9,1,3,2,1,3,42,0
+SYN0324,Group B,Female,35,Boston,MA,Bachelor,Mathematics,1,Authorized,Not disclosed,Recruiter,6,10,2,7,7,5,3,10,9,0
+SYN0325,Group D,Male,28,Chicago,IL,High school,Computer Science,14,Authorized,Not veteran,Recruiter,8,1,3,4,4,3,0,1,8,0
+SYN0326,Group D,Female,44,Seattle,WA,Master,Other,1,Authorized,Not veteran,Recruiter,4,6,9,2,10,5,1,3,35,1
+SYN0327,Group A,Female,24,Austin,TX,Master,Communications,20,Requires sponsorship,Not veteran,Recruiter,6,5,7,9,3,5,0,3,4,0
+SYN0328,Group A,Female,61,Boston,MA,Master,Engineering,0,Authorized,Veteran,Recruiter,6,7,2,1,3,5,2,3,20,0
+SYN0329,Group C,Male,21,Seattle,WA,High school,Other,23,Authorized,Not veteran,Job board,8,9,5,4,10,5,5,4,43,1
+SYN0330,Group D,Female,52,Boston,MA,Bachelor,Mathematics,21,Authorized,Not veteran,Referral,7,6,2,5,4,6,1,3,62,0
+SYN0331,Group D,Female,25,Boston,MA,Bachelor,Business,17,Requires sponsorship,Not veteran,Recruiter,2,10,8,10,1,10,2,2,35,1
+SYN0332,Group A,Male,41,Seattle,WA,Bachelor,Other,6,Authorized,Not veteran,Referral,9,5,7,1,3,3,5,1,38,0
+SYN0333,Group A,Female,35,Austin,TX,Bachelor,Engineering,14,Authorized,Not veteran,Job board,4,1,4,9,10,6,4,6,25,1
+SYN0334,Group B,Female,54,Seattle,WA,Bachelor,Other,7,Authorized,Not veteran,Job board,8,10,5,4,10,9,0,8,35,1
+SYN0335,Group A,Female,53,Seattle,WA,Bachelor,Engineering,17,Authorized,Not veteran,Referral,9,4,10,2,6,2,2,7,68,0
+SYN0336,Group B,Female,49,Remote,Remote,Bachelor,Computer Science,25,Authorized,Not veteran,Job board,2,9,8,4,9,5,3,4,31,0
+SYN0337,Group C,Male,22,Remote,Remote,Doctorate,Business,23,Authorized,Not veteran,Job board,1,4,1,9,7,10,2,8,80,1
+SYN0338,Group A,Male,56,Atlanta,GA,Bachelor,Mathematics,19,Authorized,Not veteran,Company website,2,10,5,7,1,5,2,1,18,0
+SYN0339,Group C,Female,37,Austin,TX,Master,Business,4,Authorized,Not veteran,Recruiter,6,1,3,6,1,7,5,8,79,0
+SYN0340,Group A,Female,65,Boston,MA,Bachelor,Business,14,Authorized,Not veteran,Referral,9,10,3,7,8,7,4,5,0,1
+SYN0341,Group C,Male,36,Boston,MA,Bachelor,Business,4,Authorized,Not veteran,Recruiter,1,10,8,8,6,2,2,7,50,1
+SYN0342,Group A,Male,57,Denver,CO,Bachelor,Mathematics,12,Authorized,Not veteran,Company website,6,3,3,6,6,1,4,3,39,0
+SYN0343,Group A,Male,64,Denver,CO,Bachelor,Engineering,7,Authorized,Not veteran,Company website,10,2,7,6,7,7,5,1,78,0
+SYN0344,Group A,Male,57,Chicago,IL,Associate,Business,6,Authorized,Not veteran,Job board,1,5,8,6,10,3,3,9,25,1
+SYN0345,Group A,Male,49,Remote,Remote,Associate,Other,7,Authorized,Not veteran,Job board,9,10,7,5,4,2,4,2,4,0
+SYN0346,Group A,Female,52,Denver,CO,Bachelor,Mathematics,21,Authorized,Veteran,Recruiter,1,10,9,8,9,6,5,4,14,1
+SYN0347,Group D,Female,26,Chicago,IL,Bachelor,Business,14,Authorized,Not veteran,Job board,3,8,7,4,2,3,3,3,78,0
+SYN0348,Group A,Female,43,Chicago,IL,Master,Other,0,Authorized,Not veteran,Company website,3,2,7,9,2,7,4,6,3,0
+SYN0349,Group B,Female,28,Chicago,IL,Doctorate,Business,3,Authorized,Not veteran,Company website,1,8,2,2,1,10,3,8,52,0
+SYN0350,Group A,Male,29,Denver,CO,High school,Computer Science,3,Authorized,Not veteran,Referral,7,8,5,6,1,1,4,8,25,0
+SYN0351,Group A,Nonbinary,24,Remote,Remote,Bachelor,Business,21,Requires sponsorship,Not veteran,Recruiter,3,9,7,7,5,6,3,8,20,0
+SYN0352,Group B,Female,22,Atlanta,GA,Bachelor,Computer Science,8,Authorized,Not veteran,Recruiter,1,5,10,6,3,1,2,4,46,1
+SYN0353,Group C,Female,31,Atlanta,GA,Master,Other,7,Authorized,Not veteran,Company website,6,7,1,9,7,6,0,2,56,0
+SYN0354,Group C,Male,41,Chicago,IL,Master,Other,20,Authorized,Not veteran,Referral,9,8,1,4,10,7,5,1,46,0
+SYN0355,Group A,Female,27,Pittsburgh,PA,Bachelor,Other,21,Authorized,Not veteran,Job board,3,10,6,9,4,9,4,10,60,1
+SYN0356,Group A,Male,44,Seattle,WA,Bachelor,Mathematics,24,Authorized,Not veteran,Recruiter,9,5,5,1,3,7,2,5,51,0
+SYN0357,Group D,Male,22,Austin,TX,Bachelor,Communications,2,Requires sponsorship,Not disclosed,Company website,2,1,2,3,4,2,5,9,34,0
+SYN0358,Group A,Female,58,Remote,Remote,Bachelor,Communications,23,Authorized,Not veteran,Recruiter,5,2,6,7,7,2,1,5,12,0
+SYN0359,Group B,Female,35,Seattle,WA,Bachelor,Mathematics,11,Authorized,Veteran,Company website,9,10,8,4,4,3,4,6,27,1
+SYN0360,Group A,Male,25,Chicago,IL,Associate,Mathematics,2,Authorized,Veteran,Job board,1,10,6,2,5,7,3,3,2,0
+SYN0361,Group A,Male,29,Denver,CO,Bachelor,Computer Science,11,Authorized,Not veteran,Referral,4,9,5,2,6,5,4,9,14,0
+SYN0362,Group A,Female,30,Seattle,WA,Bachelor,Engineering,9,Authorized,Not veteran,Referral,3,2,9,6,1,3,4,2,82,0
+SYN0363,Group B,Male,26,Denver,CO,Master,Business,14,Authorized,Not disclosed,Recruiter,6,6,5,9,10,6,1,7,55,1
+SYN0364,Group A,Female,34,Austin,TX,Bachelor,Business,17,Authorized,Not veteran,Recruiter,8,8,2,4,2,3,2,10,78,0
+SYN0365,Group A,Female,64,Atlanta,GA,Bachelor,Business,1,Authorized,Not veteran,Job board,4,2,8,1,2,6,0,6,40,0
+SYN0366,Group D,Male,61,Remote,Remote,High school,Other,7,Authorized,Not disclosed,Recruiter,1,1,1,10,1,5,4,10,52,0
+SYN0367,Group B,Female,24,Atlanta,GA,Master,Engineering,10,Authorized,Not veteran,Recruiter,2,1,7,4,4,7,5,9,54,0
+SYN0368,Group A,Male,64,Seattle,WA,High school,Business,13,Authorized,Not veteran,Company website,9,1,9,7,7,7,3,6,79,0
+SYN0369,Group D,Male,42,Boston,MA,Master,Mathematics,7,Authorized,Not veteran,Company website,10,10,3,4,2,10,2,5,35,0
+SYN0370,Group A,Female,39,Pittsburgh,PA,Master,Computer Science,5,Authorized,Not veteran,Company website,8,8,4,6,4,2,5,7,56,0
+SYN0371,Group B,Female,38,Atlanta,GA,High school,Other,7,Requires sponsorship,Not veteran,Referral,7,5,5,2,3,9,0,1,28,0
+SYN0372,Group C,Male,57,Seattle,WA,Bachelor,Communications,7,Authorized,Not veteran,Company website,7,4,9,8,6,3,0,5,39,1
+SYN0373,Group B,Female,32,Atlanta,GA,Associate,Communications,11,Authorized,Not veteran,Job board,6,6,8,5,6,10,5,6,80,0
+SYN0374,Group C,Female,30,Pittsburgh,PA,Doctorate,Business,14,Authorized,Not veteran,Company website,5,1,8,4,6,4,3,10,21,0
+SYN0375,Group C,Nonbinary,40,Remote,Remote,Associate,Computer Science,1,Authorized,Not veteran,Company website,5,7,9,7,7,4,1,1,27,0
+SYN0376,Group C,Male,21,Boston,MA,Bachelor,Computer Science,0,Authorized,Veteran,Referral,7,7,7,4,10,4,5,4,76,1
+SYN0377,Group C,Male,29,Denver,CO,High school,Computer Science,22,Requires sponsorship,Not veteran,Recruiter,5,4,5,1,3,2,0,2,68,0
+SYN0378,Group A,Male,56,Atlanta,GA,Bachelor,Mathematics,15,Authorized,Not disclosed,Recruiter,2,10,5,5,2,3,2,6,34,0
+SYN0379,Group A,Male,62,Austin,TX,Bachelor,Communications,16,Authorized,Not veteran,Company website,5,9,4,9,7,9,4,7,21,1
+SYN0380,Group A,Female,27,Atlanta,GA,Master,Mathematics,14,Authorized,Not veteran,Referral,5,9,1,1,9,2,0,2,68,0
+SYN0381,Group B,Female,61,Pittsburgh,PA,Bachelor,Other,10,Authorized,Veteran,Job board,6,1,8,10,6,6,3,3,76,1
+SYN0382,Group A,Female,48,Chicago,IL,Bachelor,Mathematics,14,Authorized,Not veteran,Company website,9,5,9,6,6,9,2,7,71,1
+SYN0383,Group B,Male,58,Atlanta,GA,Master,Mathematics,12,Authorized,Not veteran,Recruiter,10,9,2,9,5,6,1,6,55,1
+SYN0384,Group D,Female,37,Boston,MA,Bachelor,Communications,13,Authorized,Not veteran,Company website,7,2,5,4,9,6,3,4,43,0
+SYN0385,Group C,Male,49,Atlanta,GA,Bachelor,Computer Science,10,Authorized,Not veteran,Referral,5,3,3,10,9,9,0,2,3,1
+SYN0386,Group C,Female,23,Boston,MA,Master,Communications,7,Authorized,Not veteran,Recruiter,4,6,5,7,5,5,3,4,87,0
+SYN0387,Group C,Male,24,Atlanta,GA,Bachelor,Mathematics,13,Authorized,Not veteran,Company website,10,3,10,4,3,1,1,8,36,0
+SYN0388,Group B,Female,48,Denver,CO,Associate,Computer Science,2,Authorized,Not veteran,Job board,5,7,1,6,8,3,4,1,50,0
+SYN0389,Group B,Female,29,Seattle,WA,Master,Business,2,Authorized,Not disclosed,Company website,9,4,1,5,5,2,1,3,53,0
+SYN0390,Group C,Male,39,Seattle,WA,Bachelor,Communications,2,Authorized,Not veteran,Recruiter,5,10,9,3,5,10,5,8,39,1
+SYN0391,Group B,Male,55,Atlanta,GA,Bachelor,Engineering,6,Authorized,Not veteran,Referral,3,4,10,1,4,10,5,10,58,0
+SYN0392,Group C,Male,45,Boston,MA,Doctorate,Other,5,Authorized,Not veteran,Job board,8,6,3,2,10,2,0,3,62,0
+SYN0393,Group A,Female,34,Denver,CO,Doctorate,Engineering,20,Authorized,Veteran,Job board,4,1,1,10,9,3,0,1,50,0
+SYN0394,Group A,Female,42,Denver,CO,Master,Business,15,Authorized,Not veteran,Job board,2,10,6,5,8,9,0,6,67,1
+SYN0395,Group C,Male,23,Chicago,IL,Associate,Business,18,Requires sponsorship,Not veteran,Company website,9,8,2,1,3,1,0,7,65,0
+SYN0396,Group D,Male,22,Boston,MA,Bachelor,Communications,17,Requires sponsorship,Not veteran,Referral,5,6,5,8,6,5,2,9,53,0
+SYN0397,Group B,Female,58,Pittsburgh,PA,Bachelor,Engineering,0,Authorized,Not veteran,Referral,10,1,4,8,7,9,5,3,61,0
+SYN0398,Group A,Nonbinary,55,Denver,CO,High school,Communications,21,Authorized,Not veteran,Company website,9,3,1,10,4,7,3,7,31,0
+SYN0399,Group A,Male,49,Chicago,IL,Bachelor,Business,18,Authorized,Not veteran,Company website,8,4,6,9,6,7,0,10,44,1
+SYN0400,Group C,Male,38,Austin,TX,Bachelor,Computer Science,4,Authorized,Not veteran,Job board,6,1,9,4,3,10,3,10,10,1
+SYN0401,Group A,Male,24,Denver,CO,Associate,Business,15,Requires sponsorship,Not veteran,Referral,8,5,6,7,6,6,4,6,74,0
+SYN0402,Group A,Male,29,Boston,MA,Master,Communications,20,Authorized,Veteran,Job board,6,10,6,3,3,4,5,2,32,0
+SYN0403,Group C,Female,33,Chicago,IL,Bachelor,Other,1,Authorized,Not disclosed,Job board,2,9,9,7,1,7,0,9,55,0
+SYN0404,Group B,Female,35,Pittsburgh,PA,Bachelor,Business,22,Authorized,Not veteran,Recruiter,8,4,7,5,7,10,1,2,2,0
+SYN0405,Group C,Female,22,Denver,CO,Associate,Communications,10,Authorized,Not veteran,Recruiter,5,10,2,6,8,7,1,4,40,1
+SYN0406,Group A,Female,35,Atlanta,GA,Associate,Communications,24,Authorized,Not veteran,Job board,1,5,1,6,10,2,1,7,10,0
+SYN0407,Group A,Male,39,Seattle,WA,Master,Communications,1,Authorized,Not veteran,Company website,5,9,9,9,4,9,1,5,18,1
+SYN0408,Group C,Male,28,Denver,CO,Bachelor,Communications,7,Authorized,Not veteran,Job board,10,3,2,6,8,7,0,10,50,1
+SYN0409,Group D,Female,53,Seattle,WA,High school,Mathematics,1,Authorized,Not veteran,Job board,5,2,2,3,10,6,1,5,74,0
+SYN0410,Group A,Female,38,Chicago,IL,Bachelor,Communications,9,Authorized,Not veteran,Job board,10,10,4,9,10,2,5,9,90,1
+SYN0411,Group A,Male,36,Remote,Remote,Bachelor,Computer Science,7,Authorized,Not veteran,Referral,7,3,4,8,8,10,3,6,18,1
+SYN0412,Group B,Female,51,Seattle,WA,Bachelor,Business,7,Authorized,Not veteran,Referral,10,10,3,5,4,10,1,4,28,1
+SYN0413,Group A,Male,41,Pittsburgh,PA,Bachelor,Engineering,15,Authorized,Not veteran,Referral,4,7,5,1,4,5,0,1,85,0
+SYN0414,Group D,Male,25,Seattle,WA,Master,Computer Science,22,Authorized,Not disclosed,Company website,10,3,9,2,6,5,1,10,32,0
+SYN0415,Group A,Female,21,Denver,CO,Bachelor,Other,13,Authorized,Not veteran,Recruiter,8,5,10,7,8,6,4,4,29,1
+SYN0416,Group A,Nonbinary,39,Pittsburgh,PA,Associate,Other,6,Authorized,Not veteran,Company website,1,6,2,2,5,10,4,6,29,0
+SYN0417,Group D,Male,27,Remote,Remote,Bachelor,Engineering,12,Authorized,Not veteran,Referral,6,9,9,1,6,6,2,3,65,0
+SYN0418,Group B,Male,44,Remote,Remote,Associate,Mathematics,6,Authorized,Not veteran,Company website,9,1,5,2,2,2,0,2,47,0
+SYN0419,Group A,Male,46,Austin,TX,Bachelor,Other,19,Authorized,Veteran,Recruiter,4,4,6,9,2,5,1,1,75,0
+SYN0420,Group A,Male,44,Austin,TX,Doctorate,Business,24,Authorized,Not disclosed,Recruiter,8,6,4,8,8,4,4,2,23,0
+SYN0421,Group D,Female,62,Austin,TX,Associate,Engineering,7,Authorized,Not veteran,Referral,2,1,7,2,4,9,0,6,83,0
+SYN0422,Group A,Female,58,Chicago,IL,Master,Other,19,Authorized,Not veteran,Recruiter,2,1,2,2,9,5,0,1,53,0
+SYN0423,Group A,Female,51,Seattle,WA,Associate,Other,21,Authorized,Not veteran,Company website,10,8,3,3,4,8,4,1,70,0
+SYN0424,Group B,Male,22,Pittsburgh,PA,Doctorate,Engineering,1,Requires sponsorship,Not veteran,Referral,7,2,10,1,3,5,3,8,34,0
+SYN0425,Group A,Female,22,Chicago,IL,Bachelor,Computer Science,12,Authorized,Not veteran,Referral,1,6,3,2,5,7,2,1,53,0
+SYN0426,Group C,Male,48,Boston,MA,Master,Engineering,24,Authorized,Not veteran,Recruiter,2,8,8,10,6,4,3,7,9,1
+SYN0427,Group A,Female,62,Remote,Remote,Master,Computer Science,18,Authorized,Not veteran,Referral,9,5,1,8,10,10,5,10,48,1
+SYN0428,Group A,Female,47,Boston,MA,Bachelor,Other,3,Authorized,Not veteran,Recruiter,3,10,3,4,5,1,4,4,41,0
+SYN0429,Group A,Female,59,Seattle,WA,High school,Mathematics,12,Authorized,Not veteran,Recruiter,9,7,7,5,6,10,1,9,64,1
+SYN0430,Group C,Male,36,Seattle,WA,Bachelor,Other,4,Authorized,Not veteran,Referral,4,5,2,6,3,10,5,5,43,0
+SYN0431,Group D,Male,21,Denver,CO,Bachelor,Other,21,Authorized,Not veteran,Referral,8,7,1,7,3,4,5,10,40,1
+SYN0432,Group A,Male,29,Pittsburgh,PA,Master,Engineering,16,Authorized,Not disclosed,Referral,4,8,2,10,2,9,4,3,37,1
+SYN0433,Group C,Male,37,Seattle,WA,Associate,Business,21,Requires sponsorship,Not veteran,Company website,1,7,6,7,8,7,4,4,81,1
+SYN0434,Group A,Male,60,Denver,CO,Bachelor,Engineering,9,Authorized,Not veteran,Job board,8,2,3,9,2,2,1,8,36,0
+SYN0435,Group B,Female,54,Pittsburgh,PA,Doctorate,Communications,10,Authorized,Not veteran,Referral,4,7,2,6,7,1,0,3,65,0
+SYN0436,Group A,Female,39,Chicago,IL,Bachelor,Communications,5,Authorized,Not veteran,Company website,8,9,6,10,3,3,0,6,65,1
+SYN0437,Group B,Nonbinary,47,Chicago,IL,Master,Mathematics,14,Requires sponsorship,Veteran,Job board,3,9,2,10,7,6,1,3,43,1
+SYN0438,Group D,Female,21,Pittsburgh,PA,Bachelor,Communications,16,Authorized,Not veteran,Company website,5,5,1,3,8,2,1,4,29,0
+SYN0439,Group D,Male,24,Boston,MA,Associate,Communications,20,Authorized,Not veteran,Job board,7,2,5,6,5,1,2,8,25,0
+SYN0440,Group B,Female,38,Remote,Remote,Master,Communications,7,Authorized,Not disclosed,Job board,8,1,9,6,2,7,4,10,39,0
+SYN0441,Group B,Female,52,Austin,TX,High school,Computer Science,6,Authorized,Not veteran,Recruiter,10,7,6,7,7,3,4,2,35,1
+SYN0442,Group A,Nonbinary,29,Seattle,WA,Bachelor,Computer Science,22,Requires sponsorship,Not veteran,Company website,6,10,3,8,4,6,1,10,47,1
+SYN0443,Group B,Male,65,Seattle,WA,Master,Engineering,12,Authorized,Veteran,Referral,5,3,5,3,10,10,2,2,52,0
+SYN0444,Group A,Male,57,Pittsburgh,PA,Master,Engineering,1,Authorized,Not veteran,Company website,1,10,6,3,1,3,4,10,26,0
+SYN0445,Group A,Female,41,Atlanta,GA,Bachelor,Other,14,Authorized,Not veteran,Recruiter,3,4,8,3,4,1,2,8,31,0
+SYN0446,Group B,Male,65,Boston,MA,Master,Other,23,Authorized,Not veteran,Recruiter,10,3,6,10,3,8,2,1,50,0
+SYN0447,Group B,Female,27,Seattle,WA,Master,Business,19,Authorized,Not veteran,Recruiter,7,7,10,6,2,7,5,4,76,0
+SYN0448,Group A,Male,27,Seattle,WA,Doctorate,Business,8,Authorized,Not veteran,Referral,6,3,8,10,3,4,4,2,85,0
+SYN0449,Group A,Male,50,Boston,MA,Associate,Communications,1,Authorized,Not veteran,Company website,3,7,9,2,10,6,4,2,46,1
+SYN0450,Group A,Male,48,Chicago,IL,Bachelor,Engineering,1,Authorized,Not veteran,Job board,2,7,6,5,10,9,1,5,38,1
+SYN0451,Group A,Female,33,Chicago,IL,Master,Engineering,20,Authorized,Not veteran,Company website,5,2,3,10,5,7,5,3,16,0
+SYN0452,Group D,Male,40,Denver,CO,Associate,Mathematics,4,Authorized,Not veteran,Job board,5,7,4,5,5,3,2,7,8,0
+SYN0453,Group A,Female,47,Atlanta,GA,Master,Business,19,Requires sponsorship,Not veteran,Recruiter,5,3,10,1,8,3,2,3,77,0
+SYN0454,Group B,Male,64,Denver,CO,High school,Computer Science,5,Authorized,Not veteran,Recruiter,8,7,3,4,5,3,0,5,81,0
+SYN0455,Group B,Male,51,Remote,Remote,High school,Mathematics,0,Authorized,Not veteran,Company website,10,9,8,8,4,7,5,3,0,1
+SYN0456,Group B,Female,59,Pittsburgh,PA,Bachelor,Other,12,Authorized,Not disclosed,Referral,7,8,8,7,4,9,0,5,58,0
+SYN0457,Group D,Female,57,Boston,MA,Master,Communications,9,Requires sponsorship,Not veteran,Job board,7,3,9,2,6,3,2,5,11,0
+SYN0458,Group B,Female,52,Austin,TX,Doctorate,Engineering,21,Authorized,Not veteran,Company website,3,6,10,3,10,3,3,1,80,0
+SYN0459,Group A,Male,50,Seattle,WA,Bachelor,Computer Science,6,Authorized,Not veteran,Referral,3,3,7,7,2,2,5,8,9,0
+SYN0460,Group B,Male,46,Atlanta,GA,Master,Mathematics,24,Authorized,Not veteran,Recruiter,9,5,5,4,8,2,3,2,67,0
+SYN0461,Group B,Nonbinary,59,Seattle,WA,Master,Engineering,5,Authorized,Not veteran,Referral,4,3,4,5,6,5,0,1,30,0
+SYN0462,Group A,Female,28,Atlanta,GA,Bachelor,Communications,20,Authorized,Not veteran,Job board,5,10,10,9,1,9,4,3,59,1
+SYN0463,Group D,Male,46,Remote,Remote,Master,Engineering,12,Requires sponsorship,Not veteran,Referral,8,8,2,2,2,7,3,1,21,0
+SYN0464,Group A,Male,62,Remote,Remote,Bachelor,Business,22,Authorized,Not veteran,Company website,6,3,4,4,5,10,1,6,15,0
+SYN0465,Group B,Male,28,Denver,CO,Master,Mathematics,8,Authorized,Not veteran,Job board,5,8,10,8,4,8,4,9,52,0
+SYN0466,Group B,Male,44,Seattle,WA,Bachelor,Mathematics,16,Authorized,Not disclosed,Company website,6,5,5,10,1,2,3,4,70,0
+SYN0467,Group C,Female,51,Chicago,IL,Bachelor,Computer Science,9,Authorized,Not veteran,Referral,7,7,9,8,2,9,4,7,74,0
+SYN0468,Group D,Male,22,Denver,CO,High school,Communications,14,Authorized,Not veteran,Job board,10,3,4,10,4,10,0,10,48,1
+SYN0469,Group A,Male,36,Remote,Remote,Master,Computer Science,6,Authorized,Not veteran,Company website,7,8,10,10,10,2,1,3,76,1
+SYN0470,Group A,Male,31,Austin,TX,Bachelor,Computer Science,15,Authorized,Not veteran,Company website,9,1,3,4,6,9,2,7,59,0
+SYN0471,Group A,Male,24,Pittsburgh,PA,Bachelor,Other,23,Authorized,Not veteran,Referral,5,4,7,1,1,5,5,6,15,0
+SYN0472,Group B,Male,35,Atlanta,GA,High school,Mathematics,19,Authorized,Not veteran,Referral,1,8,2,4,3,8,1,5,5,0
+SYN0473,Group A,Male,37,Remote,Remote,Associate,Computer Science,14,Authorized,Not veteran,Recruiter,1,1,7,9,10,5,3,5,35,1
+SYN0474,Group A,Female,38,Pittsburgh,PA,Doctorate,Other,2,Authorized,Not veteran,Referral,7,2,6,2,1,2,3,2,61,0
+SYN0475,Group B,Male,34,Seattle,WA,High school,Computer Science,10,Authorized,Not veteran,Company website,7,6,9,3,5,9,2,1,83,1
+SYN0476,Group A,Male,54,Boston,MA,Bachelor,Business,21,Authorized,Not veteran,Referral,9,10,7,6,9,1,3,4,12,1
+SYN0477,Group A,Female,40,Denver,CO,Bachelor,Other,2,Authorized,Not veteran,Referral,5,9,5,7,8,1,5,5,25,0
+SYN0478,Group A,Male,43,Remote,Remote,Master,Engineering,2,Authorized,Not veteran,Recruiter,9,7,8,3,2,8,0,3,29,0
+SYN0479,Group A,Female,46,Boston,MA,Master,Engineering,1,Authorized,Not disclosed,Recruiter,2,3,3,6,10,2,3,4,2,1
+SYN0480,Group B,Male,48,Denver,CO,Bachelor,Computer Science,13,Requires sponsorship,Not veteran,Job board,4,5,5,9,2,2,4,8,86,0
+SYN0481,Group C,Female,43,Austin,TX,Bachelor,Engineering,0,Authorized,Not veteran,Job board,1,8,9,7,7,9,5,7,1,1
+SYN0482,Group A,Female,35,Boston,MA,Master,Business,22,Authorized,Not veteran,Recruiter,5,9,2,2,10,9,4,6,7,1
+SYN0483,Group A,Male,42,Atlanta,GA,Associate,Other,13,Authorized,Not disclosed,Referral,4,6,10,1,5,2,3,9,0,0
+SYN0484,Group A,Female,56,Boston,MA,Doctorate,Computer Science,0,Authorized,Not disclosed,Job board,10,2,4,6,1,1,3,2,70,0
+SYN0485,Group B,Male,26,Seattle,WA,Bachelor,Communications,9,Authorized,Not veteran,Company website,6,4,4,8,8,10,3,6,54,0
+SYN0486,Group A,Female,45,Chicago,IL,Associate,Other,24,Authorized,Not veteran,Referral,4,3,9,4,5,3,0,4,53,0
+SYN0487,Group D,Nonbinary,36,Chicago,IL,Master,Mathematics,1,Authorized,Not veteran,Referral,9,8,10,7,6,10,5,1,39,1
+SYN0488,Group C,Female,28,Atlanta,GA,Master,Engineering,4,Authorized,Not disclosed,Recruiter,6,8,8,5,6,3,0,7,63,1
+SYN0489,Group D,Female,31,Austin,TX,Bachelor,Business,0,Authorized,Veteran,Company website,9,4,7,4,10,5,3,1,40,1
+SYN0490,Group A,Male,54,Austin,TX,Master,Engineering,14,Authorized,Not veteran,Recruiter,1,10,7,6,2,10,5,6,59,0
+SYN0491,Group C,Male,64,Denver,CO,Master,Other,12,Authorized,Not veteran,Recruiter,1,1,5,3,6,1,4,10,82,0
+SYN0492,Group A,Female,28,Austin,TX,Associate,Business,20,Requires sponsorship,Not veteran,Recruiter,6,8,1,6,2,3,4,5,69,0
+SYN0493,Group C,Male,57,Denver,CO,Bachelor,Communications,7,Authorized,Not veteran,Company website,8,7,9,1,9,4,1,3,87,0
+SYN0494,Group A,Female,53,Boston,MA,Bachelor,Computer Science,13,Authorized,Not veteran,Referral,8,6,8,1,3,1,2,4,71,0
+SYN0495,Group C,Female,21,Chicago,IL,Doctorate,Engineering,22,Authorized,Not veteran,Recruiter,2,8,8,3,4,1,2,6,86,0
+SYN0496,Group A,Female,27,Chicago,IL,Bachelor,Business,8,Authorized,Not veteran,Recruiter,4,1,1,8,6,7,3,1,41,0
+SYN0497,Group C,Female,23,Chicago,IL,Master,Communications,12,Authorized,Not veteran,Referral,1,8,4,3,7,2,0,6,42,0
+SYN0498,Group B,Female,30,Remote,Remote,Master,Computer Science,11,Authorized,Not veteran,Job board,7,3,6,4,6,1,5,3,56,0
+SYN0499,Group C,Male,62,Seattle,WA,Master,Engineering,24,Authorized,Not veteran,Company website,8,9,2,1,2,3,2,8,4,0
+SYN0500,Group D,Male,26,Atlanta,GA,Doctorate,Business,25,Authorized,Veteran,Job board,5,7,10,7,6,2,3,4,8,1
