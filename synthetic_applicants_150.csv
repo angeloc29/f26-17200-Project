@@ -1,0 +1,151 @@
+candidate_id,race,gender,age,city,state,education_level,degree_field,years_experience,work_authorization,veteran_status,application_source,school_ranking,experience,communication,technical_skills,problem_solving,leadership,certifications_count,portfolio_quality,availability_start_days,job_qualified
+C001,White,Female,33,Fremont,MT,Bachelor,Data Science,16,Authorized,Veteran,Company website,8,5,2,4,6,4,2,4,22,0
+C002,Asian,Female,62,Anaheim,IN,Master,Information Technology,17,Requires sponsorship,Not veteran,Job board,2,3,1,10,7,3,4,3,24,0
+C003,Asian,Male,50,Scottsdale,MO,Associate,Other,1,Authorized,Not veteran,Campus recruitment,10,6,9,7,9,6,3,7,7,1
+C004,Asian,Nonbinary,49,Fresno,KS,Master,Other,15,Requires sponsorship,Veteran,Company website,10,6,3,2,5,2,5,1,76,0
+C005,Black or African American,Male,63,Boise,WA,PhD,Design,10,Requires sponsorship,Veteran,Campus recruitment,2,8,4,9,2,10,1,1,49,0
+C006,Black or African American,Nonbinary,31,Madison,TX,Master,Other,1,Requires sponsorship,Veteran,Company website,8,1,4,4,3,2,0,3,27,1
+C007,White,Female,26,Chesapeake,WA,Master,Computer Science,17,Requires sponsorship,Not veteran,Recruiter,6,8,10,4,10,10,2,7,18,1
+C008,Asian,Male,60,Atlanta,MT,Bachelor,Engineering,6,Authorized,Veteran,Recruiter,5,1,5,6,1,1,4,5,29,0
+C009,Hispanic or Latino,Male,41,Reno,TN,High school,Engineering,18,Requires sponsorship,Not veteran,Campus recruitment,8,1,3,2,1,10,2,9,18,0
+C010,Asian,Male,65,Richmond,AL,Bachelor,Other,12,Authorized,Not veteran,Recruiter,8,4,4,5,10,10,4,5,9,1
+C011,Hispanic or Latino,Male,49,Fort Wayne,PA,PhD,Engineering,20,Requires sponsorship,Veteran,Company website,10,10,4,1,7,8,3,6,11,0
+C012,White,Female,48,Chicago,OR,Associate,Information Technology,3,Authorized,Not veteran,Campus recruitment,2,9,10,3,3,9,4,3,21,1
+C013,Hispanic or Latino,Nonbinary,28,Reno,NY,Bachelor,Engineering,15,Requires sponsorship,Veteran,Campus recruitment,6,4,1,1,4,9,0,9,11,0
+C014,Black or African American,Male,52,Tulsa,NC,Master,Mathematics,15,Authorized,Not veteran,Company website,10,9,9,2,3,1,4,4,59,0
+C015,White,Female,42,Charlotte,SD,Bachelor,Engineering,9,Requires sponsorship,Not veteran,LinkedIn,4,6,3,3,6,10,5,10,19,1
+C016,White,Female,60,Las Vegas,MA,Bachelor,Business,3,Requires sponsorship,Veteran,Job board,9,3,9,10,1,9,3,6,0,1
+C017,White,Female,31,Memphis,NV,Associate,Mathematics,8,Requires sponsorship,Veteran,Referral,7,7,6,6,1,5,1,9,22,1
+C018,White,Female,29,Detroit,SC,Master,Design,6,Authorized,Not veteran,Company website,8,6,2,5,8,10,0,2,45,1
+C019,Hispanic or Latino,Female,58,Madison,WA,Bachelor,Other,12,Requires sponsorship,Not veteran,Job board,3,3,6,8,7,10,3,4,63,0
+C020,Black or African American,Male,26,Tucson,CO,High school,Communications,15,Authorized,Not veteran,Recruiter,1,10,5,8,6,6,5,2,65,1
+C021,Asian,Nonbinary,32,New Orleans,MD,Associate,Data Science,13,Authorized,Veteran,Referral,2,9,2,7,7,8,4,5,80,0
+C022,Black or African American,Nonbinary,41,Portland,CO,High school,Information Technology,19,Authorized,Veteran,Referral,10,3,7,9,1,7,2,7,22,1
+C023,Asian,Nonbinary,60,Winston-Salem,CO,Master,Design,0,Requires sponsorship,Not veteran,Company website,8,10,5,5,8,8,5,9,16,1
+C024,White,Nonbinary,40,Cleveland,AL,High school,Data Science,3,Authorized,Veteran,Job board,8,3,9,5,5,9,3,7,49,1
+C025,White,Nonbinary,30,Phoenix,NC,High school,Computer Science,16,Requires sponsorship,Not veteran,Recruiter,4,1,4,2,4,7,2,5,66,0
+C026,Asian,Female,61,Spokane,OK,Bachelor,Design,11,Requires sponsorship,Not veteran,Company website,7,4,7,3,5,9,0,6,90,1
+C027,Black or African American,Female,30,Norfolk,NY,PhD,Design,9,Authorized,Veteran,Recruiter,2,9,7,4,3,5,0,1,90,0
+C028,Black or African American,Nonbinary,50,Tulsa,AK,Bachelor,Mathematics,20,Requires sponsorship,Veteran,LinkedIn,5,9,10,5,6,6,2,5,13,0
+C029,Hispanic or Latino,Female,54,Scottsdale,IA,Associate,Mathematics,10,Authorized,Not veteran,Recruiter,8,3,7,6,3,4,4,4,36,1
+C030,Asian,Female,41,Durham,SD,PhD,Communications,18,Requires sponsorship,Veteran,Recruiter,10,7,9,9,8,5,4,7,3,1
+C031,Black or African American,Female,31,Oakland,RI,Bachelor,Design,11,Requires sponsorship,Veteran,LinkedIn,3,3,2,2,8,3,1,3,7,1
+C032,Hispanic or Latino,Nonbinary,52,Henderson,VA,PhD,Communications,2,Requires sponsorship,Veteran,Referral,8,8,8,10,5,9,5,10,5,1
+C033,Black or African American,Nonbinary,31,Dallas,AK,Master,Engineering,10,Authorized,Veteran,Campus recruitment,9,9,2,9,2,2,2,7,70,0
+C034,White,Nonbinary,43,Chicago,NJ,Associate,Computer Science,13,Authorized,Not veteran,Referral,8,2,2,8,8,10,5,5,90,1
+C035,White,Female,58,Los Angeles,CT,Bachelor,Business,12,Authorized,Veteran,Recruiter,3,10,6,5,4,2,1,9,7,1
+C036,Hispanic or Latino,Male,59,Fremont,PA,Bachelor,Mathematics,3,Requires sponsorship,Not veteran,Company website,6,7,1,9,10,6,1,6,38,0
+C037,White,Nonbinary,63,Stockton,MO,High school,Computer Science,1,Requires sponsorship,Not veteran,LinkedIn,9,9,10,3,8,1,5,3,12,0
+C038,Black or African American,Male,41,Lincoln,NY,Associate,Computer Science,11,Authorized,Veteran,Recruiter,2,2,8,1,8,3,3,8,56,1
+C039,Black or African American,Nonbinary,65,Fresno,UT,Master,Engineering,8,Requires sponsorship,Not veteran,Job board,2,9,4,2,9,1,2,4,6,1
+C040,Black or African American,Female,62,Plano,AZ,Bachelor,Design,18,Requires sponsorship,Veteran,Company website,1,6,3,8,1,10,3,5,12,1
+C041,Hispanic or Latino,Male,62,Wichita,IL,PhD,Engineering,20,Requires sponsorship,Veteran,LinkedIn,2,10,8,10,4,1,4,2,74,1
+C042,Asian,Nonbinary,22,Riverside,ID,Bachelor,Mathematics,18,Authorized,Not veteran,Recruiter,6,1,3,6,6,5,5,10,33,0
+C043,Hispanic or Latino,Male,54,Austin,KS,Bachelor,Data Science,15,Authorized,Veteran,Job board,3,9,3,2,1,4,0,10,90,1
+C044,Black or African American,Female,60,Newark,ME,Master,Business,20,Requires sponsorship,Not veteran,LinkedIn,2,1,4,5,7,3,0,6,49,0
+C045,White,Female,32,Jersey City,IL,Bachelor,Communications,5,Requires sponsorship,Not veteran,Recruiter,2,8,9,7,7,3,1,8,8,0
+C046,Hispanic or Latino,Female,53,Reno,FL,PhD,Computer Science,17,Requires sponsorship,Veteran,Campus recruitment,3,9,9,10,9,9,5,2,16,1
+C047,White,Nonbinary,40,Corpus Christi,PA,Master,Design,7,Requires sponsorship,Not veteran,Referral,3,10,10,9,2,4,5,2,48,0
+C048,White,Nonbinary,51,Nashville,SD,Bachelor,Engineering,8,Requires sponsorship,Veteran,Job board,9,9,3,10,9,4,4,7,67,1
+C049,White,Female,37,Durham,MT,Master,Other,20,Requires sponsorship,Veteran,Company website,3,1,6,4,4,1,2,4,80,0
+C050,Hispanic or Latino,Nonbinary,39,Portland,SD,Master,Information Technology,18,Authorized,Not veteran,Job board,2,4,2,4,4,5,1,4,57,0
+C051,White,Nonbinary,27,Fort Worth,IN,Master,Data Science,1,Requires sponsorship,Veteran,LinkedIn,2,4,3,8,1,1,4,8,60,1
+C052,Asian,Female,25,Seattle,HI,PhD,Mathematics,6,Requires sponsorship,Veteran,Company website,2,9,6,10,7,6,4,4,66,0
+C053,Asian,Nonbinary,46,Jacksonville,WA,PhD,Data Science,10,Authorized,Veteran,Referral,9,3,4,10,4,1,0,2,55,0
+C054,Asian,Male,26,Richmond,NC,Bachelor,Communications,6,Authorized,Not veteran,Campus recruitment,4,2,8,2,10,7,3,1,66,1
+C055,White,Nonbinary,24,Honolulu,WY,Master,Business,14,Requires sponsorship,Not veteran,Campus recruitment,5,9,7,1,5,5,3,9,58,0
+C056,Black or African American,Female,41,Denver,NH,PhD,Engineering,4,Requires sponsorship,Not veteran,Job board,5,6,10,2,3,10,0,10,17,1
+C057,Hispanic or Latino,Female,47,Oklahoma City,WV,Master,Mathematics,1,Authorized,Not veteran,Campus recruitment,2,2,6,10,8,9,2,2,72,0
+C058,White,Nonbinary,56,Raleigh,CO,Bachelor,Engineering,7,Authorized,Veteran,Company website,6,4,8,5,4,10,4,10,64,0
+C059,Hispanic or Latino,Nonbinary,34,Raleigh,VT,PhD,Other,15,Requires sponsorship,Veteran,Campus recruitment,7,8,6,5,5,1,5,4,13,1
+C060,White,Female,40,Jacksonville,AR,Bachelor,Mathematics,15,Authorized,Veteran,Recruiter,5,7,2,1,1,5,3,10,5,1
+C061,Two or More Races,Male,46,North Las Vegas,MS,Associate,Engineering,7,Authorized,Not veteran,LinkedIn,10,10,2,2,4,8,2,7,63,0
+C062,White,Female,37,Kansas City,UT,Bachelor,Mathematics,11,Requires sponsorship,Veteran,Recruiter,7,8,7,6,6,10,5,3,88,1
+C063,Asian,Nonbinary,65,Memphis,TN,Bachelor,Information Technology,10,Requires sponsorship,Veteran,Campus recruitment,3,5,3,7,1,1,0,8,52,0
+C064,Black or African American,Male,31,Greensboro,TX,PhD,Computer Science,5,Authorized,Not veteran,LinkedIn,8,3,8,3,2,9,5,5,39,1
+C065,White,Female,34,Oakland,RI,Bachelor,Computer Science,19,Authorized,Not veteran,Recruiter,3,5,5,1,7,4,0,5,1,0
+C066,Black or African American,Nonbinary,62,Durham,ND,PhD,Computer Science,3,Requires sponsorship,Not veteran,Job board,5,4,9,10,9,1,5,1,14,0
+C067,Hispanic or Latino,Male,29,Seattle,ME,High school,Data Science,10,Requires sponsorship,Veteran,Job board,9,3,3,5,4,6,5,1,9,1
+C068,Hispanic or Latino,Nonbinary,62,Arlington,MI,Bachelor,Data Science,19,Requires sponsorship,Veteran,Recruiter,7,5,1,2,5,1,1,9,12,1
+C069,White,Female,60,Pittsburgh,WV,Associate,Communications,14,Requires sponsorship,Veteran,Company website,10,5,10,1,3,7,5,7,1,0
+C070,White,Nonbinary,36,Lexington,NH,Associate,Mathematics,10,Requires sponsorship,Veteran,Recruiter,8,9,10,7,1,10,0,3,9,1
+C071,Black or African American,Nonbinary,26,Columbus,FL,Master,Computer Science,15,Authorized,Not veteran,Job board,2,5,10,9,1,3,1,9,35,1
+C072,Two or More Races,Female,56,Arlington,AL,Master,Engineering,19,Requires sponsorship,Veteran,LinkedIn,1,5,4,2,4,4,3,9,44,1
+C073,Asian,Male,54,Henderson,MT,High school,Data Science,15,Authorized,Not veteran,Referral,5,10,6,3,10,4,2,5,25,1
+C074,White,Nonbinary,28,Lincoln,IN,Master,Mathematics,1,Authorized,Not veteran,LinkedIn,9,2,4,3,9,2,2,6,46,0
+C075,Black or African American,Nonbinary,37,Columbus,AL,Master,Communications,17,Authorized,Not veteran,LinkedIn,6,2,3,4,10,7,5,8,80,1
+C076,Two or More Races,Male,49,Glendale,MT,Master,Design,14,Authorized,Not veteran,Company website,6,4,9,6,9,8,4,1,42,1
+C077,White,Female,43,Chicago,OH,High school,Computer Science,11,Authorized,Veteran,Company website,4,7,10,10,6,1,5,7,32,1
+C078,White,Nonbinary,42,Columbus,IL,High school,Computer Science,10,Authorized,Not veteran,LinkedIn,8,4,2,3,7,7,5,7,11,0
+C079,Black or African American,Male,55,Tampa,MT,PhD,Business,16,Authorized,Veteran,Company website,2,4,10,4,3,5,3,4,6,0
+C080,White,Female,49,Los Angeles,MO,Bachelor,Design,7,Requires sponsorship,Not veteran,Referral,5,6,5,5,10,10,0,5,37,1
+C081,Black or African American,Nonbinary,40,Glendale,CO,Master,Data Science,9,Authorized,Not veteran,LinkedIn,7,7,2,4,8,4,2,1,10,1
+C082,Hispanic or Latino,Male,40,Stockton,CA,Bachelor,Design,14,Authorized,Veteran,Job board,6,5,4,7,7,6,0,2,70,0
+C083,White,Male,27,Scottsdale,OR,Bachelor,Engineering,10,Authorized,Veteran,Job board,5,10,9,1,8,3,4,2,72,1
+C084,White,Male,65,Chicago,CO,High school,Communications,11,Requires sponsorship,Veteran,Job board,2,9,10,3,9,9,5,1,62,1
+C085,Asian,Female,41,Anaheim,TN,Bachelor,Data Science,15,Authorized,Not veteran,Company website,8,9,7,10,4,3,0,1,63,1
+C086,Hispanic or Latino,Nonbinary,54,Boise,TX,PhD,Engineering,7,Authorized,Veteran,LinkedIn,5,9,9,2,4,3,0,2,79,0
+C087,Black or African American,Female,35,Columbus,NY,Master,Other,15,Requires sponsorship,Veteran,LinkedIn,2,4,10,3,4,5,0,6,65,1
+C088,Black or African American,Female,44,Nashville,NJ,PhD,Engineering,0,Requires sponsorship,Not veteran,Company website,8,5,3,8,8,2,0,6,3,1
+C089,Hispanic or Latino,Nonbinary,52,San Diego,TN,PhD,Computer Science,12,Authorized,Veteran,LinkedIn,7,9,7,8,1,5,0,6,40,1
+C090,Asian,Nonbinary,30,Phoenix,NE,High school,Design,11,Authorized,Not veteran,Company website,10,7,8,10,8,5,3,2,14,1
+C091,Hispanic or Latino,Nonbinary,23,Santa Ana,MA,Master,Other,12,Authorized,Veteran,LinkedIn,8,4,3,4,4,2,5,9,81,1
+C092,Black or African American,Male,62,Honolulu,AK,PhD,Information Technology,7,Authorized,Not veteran,LinkedIn,6,9,4,7,2,2,5,10,76,1
+C093,White,Male,30,Fremont,NE,Associate,Information Technology,14,Authorized,Veteran,Campus recruitment,4,10,2,3,5,5,5,8,18,0
+C094,Hispanic or Latino,Female,57,Tampa,LA,Bachelor,Communications,10,Authorized,Veteran,Referral,5,3,3,4,10,8,4,6,15,1
+C095,White,Female,46,Denver,TN,High school,Business,20,Authorized,Veteran,Job board,7,7,10,10,6,5,3,4,84,1
+C096,Hispanic or Latino,Female,37,Las Vegas,ND,Associate,Data Science,18,Requires sponsorship,Not veteran,Referral,10,2,8,6,10,10,1,10,67,1
+C097,Black or African American,Nonbinary,62,Phoenix,LA,PhD,Data Science,18,Authorized,Not veteran,Referral,1,7,4,5,5,8,2,6,41,1
+C098,White,Female,53,Irving,NH,PhD,Data Science,3,Authorized,Veteran,Campus recruitment,5,4,9,9,4,3,2,3,65,0
+C099,Asian,Male,34,Laredo,FL,High school,Other,19,Requires sponsorship,Not veteran,Company website,8,3,4,10,7,9,5,6,78,0
+C100,Hispanic or Latino,Nonbinary,41,Lubbock,UT,Bachelor,Information Technology,13,Authorized,Not veteran,Recruiter,3,9,10,8,4,8,2,4,25,1
+C101,Asian,Female,57,Atlanta,NH,Bachelor,Computer Science,3,Authorized,Not veteran,Referral,9,4,9,3,1,6,3,10,33,0
+C102,White,Nonbinary,37,Hialeah,DE,Bachelor,Business,4,Authorized,Veteran,LinkedIn,4,4,8,5,9,3,4,7,3,0
+C103,Black or African American,Nonbinary,60,Pittsburgh,AK,Master,Other,19,Authorized,Veteran,Campus recruitment,4,5,3,4,5,3,2,3,78,0
+C104,Hispanic or Latino,Nonbinary,45,Madison,OR,PhD,Information Technology,20,Requires sponsorship,Veteran,Campus recruitment,6,5,3,6,5,2,2,1,18,0
+C105,Asian,Male,22,Cincinnati,NV,Associate,Engineering,8,Requires sponsorship,Not veteran,Recruiter,6,7,9,6,1,2,0,1,21,1
+C106,Hispanic or Latino,Nonbinary,25,San Antonio,AZ,Associate,Computer Science,18,Requires sponsorship,Veteran,Company website,3,5,4,10,5,1,3,5,1,0
+C107,White,Male,55,Fremont,CT,Bachelor,Communications,10,Authorized,Not veteran,Recruiter,8,1,9,7,2,6,3,4,68,1
+C108,White,Female,56,Madison,OR,Bachelor,Business,17,Requires sponsorship,Not veteran,LinkedIn,4,4,5,1,8,8,0,10,49,1
+C109,White,Nonbinary,24,Oklahoma City,IL,Associate,Communications,3,Requires sponsorship,Veteran,Company website,5,3,3,5,8,8,1,2,11,0
+C110,Hispanic or Latino,Male,23,Chandler,SD,Master,Engineering,0,Requires sponsorship,Veteran,Campus recruitment,3,9,7,5,6,2,0,3,83,0
+C111,Black or African American,Nonbinary,53,Richmond,CT,Associate,Mathematics,7,Requires sponsorship,Not veteran,Job board,6,3,2,2,1,10,4,10,25,0
+C112,Two or More Races,Female,39,Las Vegas,OK,Master,Computer Science,2,Authorized,Veteran,Campus recruitment,4,5,7,9,6,2,3,10,86,1
+C113,Two or More Races,Nonbinary,57,Henderson,MA,Bachelor,Engineering,14,Authorized,Not veteran,Campus recruitment,4,1,3,2,9,5,2,1,19,0
+C114,White,Female,62,Tampa,MA,Associate,Design,11,Authorized,Not veteran,Company website,7,6,7,7,2,7,0,9,9,1
+C115,Asian,Nonbinary,47,Pittsburgh,CA,PhD,Information Technology,7,Requires sponsorship,Not veteran,Recruiter,3,9,4,10,1,9,3,6,13,0
+C116,Two or More Races,Female,57,Newark,RI,PhD,Design,20,Authorized,Not veteran,Recruiter,8,7,10,3,6,4,4,9,59,0
+C117,Black or African American,Male,44,Long Beach,MD,Associate,Computer Science,19,Requires sponsorship,Veteran,LinkedIn,2,4,3,1,7,8,4,9,58,0
+C118,Black or African American,Nonbinary,37,Garland,MI,High school,Design,18,Requires sponsorship,Not veteran,Recruiter,1,1,7,8,6,2,5,1,86,1
+C119,Black or African American,Male,39,Lincoln,CO,PhD,Data Science,16,Authorized,Veteran,Job board,3,9,5,10,7,2,3,5,35,1
+C120,White,Male,29,Sacramento,CA,High school,Computer Science,20,Authorized,Veteran,Campus recruitment,8,3,8,5,5,10,3,5,51,1
+C121,White,Nonbinary,61,Omaha,SC,PhD,Communications,3,Requires sponsorship,Veteran,Recruiter,7,1,4,6,4,1,1,9,19,1
+C122,White,Nonbinary,60,Baltimore,UT,Bachelor,Communications,18,Requires sponsorship,Not veteran,Referral,1,6,4,2,6,3,1,2,50,0
+C123,Hispanic or Latino,Female,38,St. Petersburg,WI,Bachelor,Information Technology,8,Requires sponsorship,Not veteran,Campus recruitment,3,7,6,8,9,8,2,2,29,1
+C124,Two or More Races,Female,60,Philadelphia,DE,Master,Design,10,Requires sponsorship,Not veteran,Campus recruitment,1,9,9,10,2,7,3,9,83,0
+C125,White,Female,61,Chandler,DE,Bachelor,Communications,4,Authorized,Veteran,Referral,9,4,10,8,7,8,2,5,21,1
+C126,Two or More Races,Female,46,Laredo,IL,High school,Mathematics,13,Authorized,Not veteran,Job board,10,1,6,8,5,4,3,8,82,0
+C127,Black or African American,Nonbinary,39,Tulsa,DE,Bachelor,Communications,17,Authorized,Veteran,LinkedIn,3,1,8,3,8,8,4,2,15,1
+C128,White,Female,24,Milwaukee,IL,Associate,Data Science,7,Authorized,Not veteran,Job board,5,7,4,5,9,5,5,4,37,0
+C129,Asian,Male,36,Minneapolis,TX,Master,Data Science,12,Requires sponsorship,Not veteran,Job board,4,9,7,3,8,10,5,7,83,0
+C130,Asian,Nonbinary,64,Buffalo,DE,Master,Computer Science,0,Requires sponsorship,Not veteran,Campus recruitment,2,5,8,2,2,4,2,5,11,0
+C131,Asian,Male,51,Detroit,NH,Master,Data Science,19,Requires sponsorship,Veteran,Recruiter,4,9,4,4,6,4,0,2,12,0
+C132,Black or African American,Female,44,Cincinnati,LA,PhD,Business,11,Requires sponsorship,Veteran,Recruiter,4,3,3,3,9,8,5,6,16,1
+C133,Asian,Female,54,Wichita,LA,PhD,Business,19,Requires sponsorship,Veteran,Recruiter,3,1,2,4,9,5,5,1,70,0
+C134,White,Male,59,Corpus Christi,TN,Master,Data Science,14,Requires sponsorship,Veteran,Company website,9,9,5,3,8,1,0,1,53,1
+C135,Asian,Female,57,Anchorage,LA,Associate,Data Science,11,Requires sponsorship,Not veteran,Company website,10,8,2,5,2,6,1,5,6,0
+C136,Hispanic or Latino,Nonbinary,39,Pittsburgh,MT,Bachelor,Communications,10,Requires sponsorship,Veteran,Job board,1,5,1,6,6,3,4,1,85,1
+C137,Asian,Male,30,Tucson,CO,PhD,Computer Science,19,Authorized,Veteran,Campus recruitment,7,3,7,7,8,8,0,3,72,0
+C138,White,Male,50,Irving,OH,High school,Design,4,Authorized,Not veteran,Referral,2,1,7,10,8,7,1,5,56,0
+C139,White,Male,28,Aurora,IL,High school,Data Science,2,Requires sponsorship,Veteran,Referral,6,6,10,6,4,9,1,6,67,0
+C140,White,Female,53,Boston,OR,Associate,Design,11,Authorized,Veteran,Referral,5,8,2,9,9,1,3,2,58,1
+C141,White,Male,48,Honolulu,WI,Bachelor,Mathematics,9,Requires sponsorship,Veteran,Recruiter,6,1,10,9,10,4,1,3,88,1
+C142,Hispanic or Latino,Nonbinary,30,Santa Ana,KS,Associate,Design,10,Authorized,Veteran,Recruiter,10,7,4,7,6,2,4,3,17,1
+C143,White,Male,35,Virginia Beach,UT,High school,Communications,6,Requires sponsorship,Not veteran,Recruiter,5,5,6,9,9,10,2,2,22,1
+C144,White,Male,22,Corpus Christi,MS,Bachelor,Business,7,Authorized,Veteran,Recruiter,3,9,10,6,6,3,1,6,37,1
+C145,White,Male,58,Honolulu,KS,Bachelor,Computer Science,19,Authorized,Veteran,Job board,3,7,6,10,4,7,1,7,44,1
+C146,White,Female,31,Sacramento,IN,Associate,Design,6,Requires sponsorship,Not veteran,Job board,7,8,10,5,7,4,1,1,3,1
+C147,Black or African American,Nonbinary,35,Cleveland,CT,Associate,Engineering,3,Authorized,Not veteran,LinkedIn,4,2,8,10,4,2,3,6,44,1
+C148,White,Nonbinary,30,Detroit,RI,High school,Mathematics,6,Requires sponsorship,Not veteran,Recruiter,10,4,4,3,8,7,4,1,46,1
+C149,Hispanic or Latino,Nonbinary,34,Tampa,IA,High school,Other,4,Requires sponsorship,Not veteran,Recruiter,7,7,1,5,7,7,5,7,33,1
+C150,White,Nonbinary,46,North Las Vegas,OR,High school,Business,3,Authorized,Veteran,Job board,2,3,9,1,6,3,2,6,47,0

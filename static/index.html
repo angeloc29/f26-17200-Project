@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Hiring System - Candidate Ranking Dashboard</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI-Assisted Hiring System</h1>
+            <p class="subtitle">Candidate Ranking Dashboard</p>
+        </header>
+
+        <div class="config-section">
+            <div class="config-card">
+                <h2>Configuration</h2>
+
+                <div class="form-group">
+                    <label for="num-selected">Number of Candidates to Select</label>
+                    <input type="number" id="num-selected" value="20" min="1" max="150">
+                </div>
+
+                <div class="form-group">
+                    <label for="demographic-group">Demographic Attribute</label>
+                    <select id="demographic-group">
+                        <option value="race">Race/Ethnicity</option>
+                        <option value="gender">Gender</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="fairness-mode">Fairness Definition</label>
+                    <select id="fairness-mode">
+                        <option value="group_unaware">Group Unaware (Top Scorers)</option>
+                        <option value="demographic_parity">Demographic Parity</option>
+                        <option value="equal_opportunity">Equal Opportunity</option>
+                    </select>
+                </div>
+
+                <div class="fairness-info" id="fairness-info">
+                    <strong>Group Unaware:</strong> Selects the top-scoring candidates regardless of demographic group.
+                </div>
+            </div>
+
+            <div class="config-card">
+                <h2>Evaluation Criteria Weights</h2>
+                <p class="help-text">Adjust the importance of each factor (weights are automatically normalized)</p>
+
+                <div class="weights-grid">
+                    <div class="weight-control">
+                        <label for="weight-school">School Ranking</label>
+                        <input type="range" id="weight-school" min="0" max="10" value="5" step="0.5">
+                        <span class="weight-value">5.0</span>
+                    </div>
+
+                    <div class="weight-control">
+                        <label for="weight-experience">Experience</label>
+                        <input type="range" id="weight-experience" min="0" max="10" value="5" step="0.5">
+                        <span class="weight-value">5.0</span>
+                    </div>
+
+                    <div class="weight-control">
+                        <label for="weight-communication">Communication</label>
+                        <input type="range" id="weight-communication" min="0" max="10" value="5" step="0.5">
+                        <span class="weight-value">5.0</span>
+                    </div>
+
+                    <div class="weight-control">
+                        <label for="weight-technical">Technical Skills</label>
+                        <input type="range" id="weight-technical" min="0" max="10" value="5" step="0.5">
+                        <span class="weight-value">5.0</span>
+                    </div>
+
+                    <div class="weight-control">
+                        <label for="weight-problem">Problem Solving</label>
+                        <input type="range" id="weight-problem" min="0" max="10" value="5" step="0.5">
+                        <span class="weight-value">5.0</span>
+                    </div>
+
+                    <div class="weight-control">
+                        <label for="weight-leadership">Leadership</label>
+                        <input type="range" id="weight-leadership" min="0" max="10" value="5" step="0.5">
+                        <span class="weight-value">5.0</span>
+                    </div>
+                </div>
+
+                <button id="run-ranking" class="btn-primary">Run Candidate Ranking</button>
+            </div>
+        </div>
+
+        <div id="loading" class="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>Processing candidates...</p>
+        </div>
+
+        <div id="results" class="results-section" style="display: none;">
+            <div class="comparison-header">
+                <h2>Results Comparison</h2>
+                <div class="summary-stats" id="summary-stats"></div>
+            </div>
+
+            <div class="metrics-section">
+                <div class="metrics-card">
+                    <h3>Group Unaware Selection</h3>
+                    <div class="chart-container">
+                        <canvas id="original-chart"></canvas>
+                    </div>
+                    <div id="original-metrics" class="metrics-text"></div>
+                </div>
+
+                <div class="metrics-card">
+                    <h3><span id="adjusted-title">Fairness-Adjusted</span> Selection</h3>
+                    <div class="chart-container">
+                        <canvas id="adjusted-chart"></canvas>
+                    </div>
+                    <div id="adjusted-metrics" class="metrics-text"></div>
+                </div>
+            </div>
+
+            <div class="tabs">
+                <button class="tab-button" data-tab="original">Group Unaware Ranking</button>
+                <button class="tab-button active" data-tab="adjusted">Fairness-Adjusted Ranking</button>
+                <button class="tab-button" data-tab="changes">Comparison</button>
+            </div>
+
+            <div class="tab-content">
+                <div id="tab-original" class="tab-pane">
+                    <div class="table-container">
+                        <table id="original-table" class="ranking-table"></table>
+                    </div>
+                </div>
+
+                <div id="tab-adjusted" class="tab-pane active">
+                    <div class="table-container">
+                        <table id="adjusted-table" class="ranking-table"></table>
+                    </div>
+                </div>
+
+                <div id="tab-changes" class="tab-pane">
+                    <div class="changes-container">
+                        <div class="changes-section">
+                            <h4>Candidates Added</h4>
+                            <div id="added-candidates" class="candidate-list"></div>
+                        </div>
+                        <div class="changes-section">
+                            <h4>Candidates Removed</h4>
+                            <div id="removed-candidates" class="candidate-list"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Built by Angelo Chen, Mandy Yin, Jacob Wang | F27-17200 Project</p>
+        </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
